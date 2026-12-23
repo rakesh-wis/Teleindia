@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <defs>
+    <linearGradient id="prBg" x1="0" y1="0" x2="800" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F0F7FF"/>
+      <stop offset="55%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#ECFDF5"/>
+    </linearGradient>
+    <linearGradient id="prCard" x1="120" y1="80" x2="680" y2="370" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#031B38"/>
+      <stop offset="100%" stop-color="#004C91"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#prBg)"/>
+  <circle cx="150" cy="90" r="140" fill="#38BDF8" opacity="0.16"/>
+  <circle cx="670" cy="360" r="160" fill="#44B649" opacity="0.16"/>
+  <!-- Modular Optical Switch Chassis -->
+  <rect x="96" y="88" width="608" height="170" rx="22" fill="url(#prCard)" stroke="#7DD3FC" stroke-width="2" stroke-opacity="0.5"/>
+  <rect x="128" y="114" width="170" height="12" rx="6" fill="#38BDF8"/>
+  <rect x="612" y="112" width="60" height="16" rx="8" fill="#44B649"/>
+  <!-- SFP+ Optical Transceiver Bank -->
+  <g>
+    <rect x="128" y="148" width="54" height="76" rx="10" fill="#0A2B54" stroke="#38BDF8" stroke-width="1.8"/>
+    <rect x="138" y="160" width="34" height="22" rx="4" fill="#38BDF8" opacity="0.85"/>
+    <circle cx="155" cy="204" r="5" fill="#44B649"/>
+    <rect x="196" y="148" width="54" height="76" rx="10" fill="#0A2B54" stroke="#38BDF8" stroke-width="1.8"/>
+    <rect x="206" y="160" width="34" height="22" rx="4" fill="#0E7AE6"/>
+    <circle cx="223" cy="204" r="5" fill="#44B649"/>
+    <rect x="264" y="148" width="54" height="76" rx="10" fill="#0A2B54" stroke="#44B649" stroke-width="1.8"/>
+    <rect x="274" y="160" width="34" height="22" rx="4" fill="#44B649" opacity="0.85"/>
+    <circle cx="291" cy="204" r="5" fill="#38BDF8"/>
+    <rect x="332" y="148" width="54" height="76" rx="10" fill="#0A2B54" stroke="#38BDF8" stroke-width="1.8"/>
+    <rect x="342" y="160" width="34" height="22" rx="4" fill="#38BDF8" opacity="0.85"/>
+    <circle cx="359" cy="204" r="5" fill="#44B649"/>
+  </g>
+  <!-- Telemetry Hardware Module -->
+  <rect x="424" y="148" width="248" height="76" rx="12" fill="#082447" stroke="#7DD3FC" stroke-opacity="0.35"/>
+  <path d="M446 196 L484 176 L526 192 L572 164 L624 182 L650 170" stroke="#44B649" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="572" cy="164" r="6" fill="#38BDF8"/>
+  <!-- Bright Frosted Lower Spec Cards -->
+  <rect x="96" y="282" width="190" height="96" rx="18" fill="#FFFFFF" fill-opacity="0.88" stroke="#BAE6FD" stroke-width="2"/>
+  <circle cx="136" cy="330" r="20" fill="#E0F2FE"/>
+  <path d="M128 330 L134 336 L146 324" stroke="#005AAA" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="170" y="316" width="90" height="10" rx="5" fill="#005AAA"/>
+  <rect x="170" y="336" width="64" height="8" rx="4" fill="#64748B" opacity="0.45"/>
+
+  <rect x="305" y="282" width="190" height="96" rx="18" fill="#FFFFFF" fill-opacity="0.88" stroke="#BBF7D0" stroke-width="2"/>
+  <circle cx="345" cy="330" r="20" fill="#DCFCE7"/>
+  <circle cx="345" cy="330" r="8" fill="#44B649"/>
+  <rect x="379" y="316" width="90" height="10" rx="5" fill="#15803D"/>
+  <rect x="379" y="336" width="64" height="8" rx="4" fill="#64748B" opacity="0.45"/>
+
+  <rect x="514" y="282" width="190" height="96" rx="18" fill="#FFFFFF" fill-opacity="0.88" stroke="#BAE6FD" stroke-width="2"/>
+  <circle cx="554" cy="330" r="20" fill="#E0F2FE"/>
+  <rect x="546" y="322" width="16" height="16" rx="4" fill="#0E7AE6"/>
+  <rect x="588" y="316" width="90" height="10" rx="5" fill="#0F172A"/>
+  <rect x="588" y="336" width="64" height="8" rx="4" fill="#64748B" opacity="0.45"/>
+</svg>

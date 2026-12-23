@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <defs>
+    <linearGradient id="caBg" x1="0" y1="0" x2="800" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#03162D"/>
+      <stop offset="100%" stop-color="#00529C"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#caBg)"/>
+  <!-- Engineering Audit Clipboard & Radar -->
+  <rect x="92" y="62" width="320" height="326" rx="18" fill="#052142" stroke="#2563A6" stroke-width="2"/>
+  <rect x="122" y="92" width="180" height="14" rx="7" fill="#38BDF8" opacity="0.85"/>
+  <rect x="122" y="120" width="240" height="8" rx="4" fill="#94A3B8" opacity="0.5"/>
+  <!-- Checklist Rows -->
+  <g>
+    <rect x="122" y="156" width="260" height="44" rx="10" fill="#082D59" stroke="#1E4D80"/>
+    <circle cx="146" cy="178" r="10" fill="#44B649"/>
+    <path d="M141 178 L145 182 L152 174" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/>
+    <rect x="170" y="173" width="175" height="10" rx="5" fill="#E2E8F0" opacity="0.85"/>
+
+    <rect x="122" y="214" width="260" height="44" rx="10" fill="#082D59" stroke="#1E4D80"/>
+    <circle cx="146" cy="236" r="10" fill="#44B649"/>
+    <path d="M141 236 L145 240 L152 232" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/>
+    <rect x="170" y="231" width="150" height="10" rx="5" fill="#E2E8F0" opacity="0.85"/>
+
+    <rect x="122" y="272" width="260" height="44" rx="10" fill="#082D59" stroke="#1E4D80"/>
+    <circle cx="146" cy="294" r="10" fill="#38BDF8"/>
+    <path d="M141 294 L145 298 L152 290" stroke="#041933" stroke-width="2.2" stroke-linecap="round"/>
+    <rect x="170" y="289" width="190" height="10" rx="5" fill="#E2E8F0" opacity="0.85"/>
+  </g>
+  <!-- Capacity Radar & Bar Analytics -->
+  <rect x="444" y="62" width="264" height="326" rx="18" fill="#052142" stroke="#44B649" stroke-width="2"/>
+  <circle cx="576" cy="186" r="76" stroke="#1B4D80" stroke-width="2"/>
+  <circle cx="576" cy="186" r="48" stroke="#1B4D80" stroke-width="2"/>
+  <polygon points="576,118 638,168 614,244 532,232 518,162" fill="#44B649" fill-opacity="0.25" stroke="#44B649" stroke-width="3"/>
+  <rect x="484" y="294" width="32" height="58" rx="6" fill="#0E7AE6"/>
+  <rect x="530" y="274" width="32" height="78" rx="6" fill="#38BDF8"/>
+  <rect x="576" y="256" width="32" height="96" rx="6" fill="#44B649"/>
+  <rect x="622" y="282" width="32" height="70" rx="6" fill="#0E7AE6"/>
+</svg>

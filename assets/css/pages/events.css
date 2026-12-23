@@ -1,0 +1,125 @@
+/* Events page — dark glass calendar */
+
+.events-page {
+  background: var(--ti-bg);
+  color: #fff;
+}
+
+.evt-type-tab.is-active {
+  background: linear-gradient(120deg, rgba(0, 90, 170, 0.65), rgba(78, 168, 255, 0.35));
+  border: 1px solid rgba(78, 168, 255, 0.5);
+  color: #fff;
+  box-shadow: 0 10px 22px rgba(0, 90, 170, 0.24);
+}
+
+.evt-type-tab[data-evt-type="internal"].is-active {
+  background: linear-gradient(120deg, rgba(68, 182, 73, 0.52), rgba(46, 139, 51, 0.35));
+  border-color: rgba(68, 182, 73, 0.5);
+  box-shadow: 0 10px 22px rgba(68, 182, 73, 0.22);
+}
+
+.cal-nav-btn {
+  width: 2.1rem;
+  height: 2.1rem;
+  border-radius: 0.65rem;
+  border: 1px solid var(--ti-glass-border);
+  background: rgba(255, 255, 255, 0.04);
+  color: var(--ti-text-2);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+  cursor: pointer;
+}
+
+.cal-nav-btn:hover {
+  border-color: rgba(0, 212, 255, 0.4);
+  color: var(--ti-accent);
+}
+
+.cal-day-cell {
+  position: relative;
+  height: 2.65rem;
+  border-radius: 0.75rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--ti-text-2);
+  border: 1px solid transparent;
+  transition: all 0.22s ease;
+}
+
+.cal-day-cell.is-today {
+  border-color: var(--ti-glass-border);
+  background: rgba(255, 255, 255, 0.05);
+  color: #fff;
+}
+
+.cal-day-cell.has-event-external {
+  background: rgba(78, 168, 255, 0.16);
+  border-color: rgba(78, 168, 255, 0.4);
+  color: #7CC4FF;
+  cursor: pointer;
+}
+
+.cal-day-cell.has-event-external:hover,
+.cal-day-cell.has-event-external.is-selected {
+  background: var(--ti-accent-2);
+  border-color: var(--ti-accent);
+  color: #FFFFFF;
+}
+
+.cal-day-cell.has-event-internal {
+  background: rgba(68, 182, 73, 0.18);
+  border-color: rgba(68, 182, 73, 0.42);
+  color: #6EE773;
+  cursor: pointer;
+}
+
+.cal-day-cell.has-event-internal:hover,
+.cal-day-cell.has-event-internal.is-selected {
+  background: var(--ti-highlight);
+  border-color: var(--ti-highlight);
+  color: #FFFFFF;
+}
+
+.cal-day-cell.is-empty {
+  pointer-events: none;
+}
+
+.cal-day-cell.is-dimmed-event {
+  opacity: 0.45;
+  cursor: pointer;
+}
+
+.cal-event-dot {
+  width: 5px;
+  height: 5px;
+  border-radius: 999px;
+  margin-top: 2px;
+}
+
+.event-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 150;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  background: rgba(4, 8, 16, 0.72);
+  backdrop-filter: blur(8px);
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity 0.3s ease, visibility 0.3s ease;
+}
+
+.event-modal.is-open {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}

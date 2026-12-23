@@ -1,0 +1,22 @@
+/* Awards page — dark glass */
+
+.awards-page {
+  background: var(--ti-bg);
+  color: #fff;
+}
+
+.iso-matrix-card {
+  min-height: 100%;
+}
+
+.ti-card-float-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  border-radius: 0.85rem;
+  background: linear-gradient(135deg, var(--ti-accent-2), var(--ti-highlight));
+  color: #FFFFFF;
+  box-shadow: 0 10px 24px rgba(0, 90, 170, 0.28);
+}

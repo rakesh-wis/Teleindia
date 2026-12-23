@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Service Details | Teleindia Networks Private Limited</title>
+  <meta name="description"
+    content="Detailed capabilities, delivery approach and technical deliverables for Teleindia's telecom solutions." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Poppins:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="assets/css/common.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="assets/css/theme.css" />
+  <link rel="stylesheet" href="assets/css/animation.css" />
+  <link rel="stylesheet" href="assets/css/pages/service-detail.css" />
+</head>
+
+<body class="sd-page-shell antialiased">
+
+  <div id="site-header"></div>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="page-hero sd-band-dark relative overflow-hidden">
+      <div class="ti-aurora-layer" aria-hidden="true">
+        <div class="ti-aurora-wave ti-aurora-wave--blue"></div>
+        <div class="ti-aurora-wave ti-aurora-wave--green"></div>
+        <div class="ti-light-streak"></div>
+      </div>
+      <div class="sd-hero-grid" aria-hidden="true"></div>
+
+      <div
+        class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+        <div class="lg:col-span-7 space-y-5" data-reveal="up">
+          <nav class="flex flex-wrap items-center gap-2 text-xs font-mono-tech uppercase tracking-widest text-ti-green"
+            aria-label="Breadcrumb">
+            <a href="index.html" class="hover:underline text-slate-300">Home</a>
+            <span>/</span>
+            <a href="services.html" class="hover:underline text-slate-300">Product &amp; Services</a>
+            <span>/</span>
+            <span id="svc-breadcrumb">Service Details</span>
+          </nav>
+
+          <div>
+            <span id="svc-category"
+              class="inline-flex items-center px-3.5 py-1 rounded-full bg-white/10 border border-white/20 backdrop-blur-md text-xs font-semibold text-sky-200"></span>
+          </div>
+
+          <h1 id="svc-name" class="ti-page-title"></h1>
+          <p id="svc-hero-title" class="text-lg sm:text-xl font-semibold text-ti-green"></p>
+          <p id="svc-hero-lead" class="text-slate-200 leading-relaxed"></p>
+          <p id="svc-hero-body" class="text-sm sm:text-base text-slate-300 leading-relaxed"></p>
+
+          <div class="pt-2 flex flex-wrap gap-3">
+            <a id="svc-hero-cta" href="contact.html" class="btn-green">Discuss Your Requirements</a>
+            <a href="projects.html" class="btn-outline-light">Explore Related Projects</a>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5" data-reveal="right" data-delay="100">
+          <div class="sd-hero-visual-wrap relative">
+            <div class="sd-hero-glow" aria-hidden="true"></div>
+            <div class="sd-glass-card sd-anim-card overflow-hidden relative z-10">
+              <div class="relative h-60 sm:h-72 overflow-hidden bg-ti-navy">
+                <img id="svc-hero-image" src="assets/images/telecom-tower-field.jpg" alt="Teleindia Service Visual"
+                  class="sd-hero-img w-full h-full object-cover" />
+                <div class="ti-card-media-overlay"></div>
+                <span class="sd-hero-orbit" aria-hidden="true"></span>
+                <span class="sd-hero-scan" aria-hidden="true"></span>
+                <div class="absolute top-4 left-4 z-10">
+                  <span id="svc-hero-icon" class="sd-icon-chip border border-white/30"></span>
+                </div>
+                <div class="absolute bottom-4 left-5 right-5 z-10">
+                  <p id="svc-hero-card-caption"
+                    class="font-display font-bold text-white text-base sm:text-lg leading-snug"></p>
+                </div>
+              </div>
+              <div id="svc-hero-kpis" class="p-4 sm:p-5 grid grid-cols-3 gap-3 text-center"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sticky 7-Service Switcher Bar -->
+    <nav class="service-switcher-sticky" aria-label="Product and Services navigation">
+      <div id="svc-switcher-bar"
+        class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 flex items-center gap-2 overflow-x-auto"></div>
+    </nav>
+
+    <!-- Capabilities / Service Portfolio -->
+    <section class="sd-section section-pad">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10" data-reveal="up">
+          <div class="max-w-2xl">
+            <h2 id="svc-cap-title" class="ti-section-title"></h2>
+            <p id="svc-cap-subtitle" class="text-sm sm:text-base text-ti-muted mt-2.5 leading-relaxed"></p>
+            <div class="brand-accent-bar mt-4"></div>
+          </div>
+          <span id="svc-cap-count"
+            class="px-4 py-1.5 rounded-full bg-white/10 border border-white/15 text-ti-accent font-mono-tech text-xs font-bold shrink-0"></span>
+        </div>
+        <div id="svc-capabilities-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+      </div>
+    </section>
+
+    <!-- Interactive Glass Delivery Approach Console -->
+    <section class="sd-section section-pad overflow-hidden">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 space-y-8">
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6" data-reveal="up">
+          <div class="max-w-2xl">
+            <h2 id="svc-workflow-title" class="ti-section-title"></h2>
+            <div class="brand-accent-bar mt-4"></div>
+            <p id="svc-workflow-note" class="mt-4 text-ti-muted leading-relaxed"></p>
+          </div>
+          <div id="svc-wf-chain" class="flex flex-wrap items-center gap-1.5"></div>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-7 items-stretch">
+          <div class="lg:col-span-5" data-reveal="left">
+            <div
+              class="sd-wf-console sd-anim-card h-full p-7 sm:p-8 flex flex-col items-center justify-between text-center">
+              <div class="w-full flex items-center justify-between gap-2">
+                <span class="inline-flex items-center gap-2 text-xs font-mono-tech font-semibold text-ti-green">
+                  <span class="w-2 h-2 rounded-full bg-ti-green animate-signal"></span>
+                  <span id="svc-wf-step-counter">Stage</span>
+                </span>
+                <div class="flex items-center gap-2">
+                  <button type="button" id="svc-wf-prev" class="sd-wf-nav-btn" aria-label="Previous stage">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" />
+                    </svg>
+                  </button>
+                  <button type="button" id="svc-wf-next" class="sd-wf-nav-btn" aria-label="Next stage">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+                    </svg>
+                  </button>
+                </div>
+              </div>
+
+              <div class="sd-wf-orb-stage my-6">
+                <span class="sd-wf-orbit-dash" aria-hidden="true"></span>
+                <svg class="sd-wf-progress-svg" viewBox="0 0 180 180" aria-hidden="true">
+                  <defs>
+                    <linearGradient id="sdWfArcGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                      <stop offset="0%" stop-color="#4EA8FF" />
+                      <stop offset="100%" stop-color="#44B649" />
+                    </linearGradient>
+                  </defs>
+                  <circle cx="90" cy="90" r="78" fill="none" stroke="rgba(186, 214, 250, 0.16)" stroke-width="6" />
+                  <circle id="svc-wf-ring-arc" cx="90" cy="90" r="78" fill="none" stroke="url(#sdWfArcGrad)"
+                    stroke-width="6" stroke-linecap="round" stroke-dasharray="490.09" stroke-dashoffset="490.09"
+                    transform="rotate(-90 90 90)" />
+                </svg>
+                <div class="sd-wf-core">
+                  <span id="svc-wf-vis-icon" class="sd-wf-core__icon"></span>
+                </div>
+              </div>
+
+              <div class="space-y-2 max-w-sm">
+                <h3 id="svc-wf-spot-title" class="font-display text-xl sm:text-2xl font-bold text-white"></h3>
+                <p id="svc-wf-spot-desc" class="text-sm text-ti-muted leading-relaxed"></p>
+              </div>
+
+              <div id="svc-wf-dots" class="mt-6 flex items-center justify-center gap-2"></div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-7 sd-wf-rail-wrap" data-reveal="right">
+            <div class="sd-wf-spine" aria-hidden="true">
+              <div id="svc-wf-rail-fill" class="sd-wf-spine__fill"></div>
+            </div>
+            <div id="svc-workflow-steps" class="space-y-3.5"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Context-Aware Showcase (Submarine / MOFN / Product Ecosystem / Supply Chain) -->
+    <section id="svc-special-showcase" class="hidden sd-section section-pad">
+    </section>
+
+    <!-- Deliverables & Why Teleindia Symmetrical Split -->
+    <section class="sd-section section-pad ">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+        <div class="lg:col-span-6 sd-glass-panel p-7 sm:p-8 flex flex-col justify-between" data-reveal="left">
+          <div>
+            <h3 id="svc-deliverables-title" class="font-display text-lg sm:text-xl font-bold text-white"></h3>
+            <p id="svc-deliverables-intro" class="text-sm text-ti-muted mt-2 mb-5 leading-relaxed"></p>
+            <ul id="svc-deliverables-list" class="space-y-2.5"></ul>
+          </div>
+        </div>
+
+        <div class="lg:col-span-6 sd-glass-panel sd-glass-panel--green p-7 sm:p-8 relative overflow-hidden"
+          data-reveal="right">
+          <div class="relative z-10">
+            <h3 id="svc-highlights-title" class="font-display text-lg sm:text-xl font-bold text-white mb-5"></h3>
+            <div id="svc-highlights-grid" class="grid grid-cols-1 sm:grid-cols-2 gap-4"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Related Projects & Bottom CTA -->
+    <section class="sd-section section-pad pb-10 lg:pb-16">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
+        <div id="svc-related-projects-wrap">
+          <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8" data-reveal="up">
+            <div>
+              <h2 class="ti-section-title">Related Projects &amp; Case Studies</h2>
+            </div>
+            <a href="projects.html" class="btn-primary text-sm shrink-0">View All Projects &rarr;</a>
+          </div>
+          <div id="svc-related-projects" class="grid grid-cols-1 md:grid-cols-3 gap-6"></div>
+        </div>
+
+        <div class="sd-cta-band p-8 sm:p-11 relative overflow-hidden" data-reveal="scale">
+          <div class="relative z-10 flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+            <div class="max-w-2xl">
+              <h2 id="svc-cta-title" class="ti-section-title"></h2>
+              <p id="svc-cta-body" class="mt-2.5 text-ti-muted leading-relaxed"></p>
+            </div>
+            <div class="flex flex-wrap gap-3 shrink-0">
+              <a id="svc-cta-primary" href="contact.html" class="btn-green">Discuss Your Project</a>
+              <a href="contact.html" class="btn-outline-light">Contact Us</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js" defer></script>
+  <script src="assets/js/site-data.js"></script>
+  <script src="assets/js/animation.js" defer></script>
+  <script src="assets/js/animations.js" defer></script>
+  <script src="assets/js/common.js" defer></script>
+  <script src="assets/js/pages/service-detail.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+</body>
+
+</html>

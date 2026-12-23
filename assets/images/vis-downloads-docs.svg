@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <defs>
+    <linearGradient id="dlBg" x1="0" y1="0" x2="800" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F0F7FF"/>
+      <stop offset="55%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#ECFDF5"/>
+    </linearGradient>
+    <linearGradient id="dlDoc" x1="180" y1="70" x2="540" y2="390" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#042147"/>
+      <stop offset="100%" stop-color="#005AAA"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#dlBg)"/>
+  <circle cx="190" cy="110" r="140" fill="#38BDF8" opacity="0.16"/>
+  <circle cx="620" cy="340" r="160" fill="#44B649" opacity="0.18"/>
+  <!-- Stacked Glass Brochures & Technical Docs -->
+  <rect x="180" y="92" width="290" height="296" rx="22" fill="#FFFFFF" fill-opacity="0.72" stroke="#BAE6FD" stroke-width="2" transform="rotate(-5 180 92)"/>
+  <rect x="220" y="76" width="300" height="304" rx="24" fill="url(#dlDoc)" stroke="#7DD3FC" stroke-width="2" stroke-opacity="0.5"/>
+  <rect x="256" y="114" width="110" height="14" rx="7" fill="#44B649"/>
+  <rect x="256" y="144" width="224" height="12" rx="6" fill="#FFFFFF" fill-opacity="0.9"/>
+  <rect x="256" y="168" width="180" height="10" rx="5" fill="#93C5FD" fill-opacity="0.75"/>
+  <!-- Schematic Diagram Block -->
+  <rect x="256" y="200" width="224" height="108" rx="14" fill="#062954" stroke="#38BDF8" stroke-opacity="0.4"/>
+  <path d="M278 274 L322 240 L368 258 L418 220 L458 242" stroke="#4ADE80" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="322" cy="240" r="5" fill="#38BDF8"/>
+  <circle cx="418" cy="220" r="5" fill="#38BDF8"/>
+  <rect x="256" y="328" width="128" height="12" rx="6" fill="#38BDF8" fill-opacity="0.65"/>
+  <!-- Floating Frosted Download Badge -->
+  <rect x="464" y="176" width="196" height="168" rx="24" fill="#FFFFFF" fill-opacity="0.92" stroke="#BBF7D0" stroke-width="2.5"/>
+  <circle cx="562" cy="244" r="36" fill="#E0F2FE" stroke="#005AAA" stroke-width="3"/>
+  <path d="M562 224 V262 M546 248 L562 264 L578 248" stroke="#005AAA" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="514" y="298" width="96" height="12" rx="6" fill="#44B649"/>
+</svg>

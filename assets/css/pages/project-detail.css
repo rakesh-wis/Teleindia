@@ -1,0 +1,270 @@
+/* ==========================================================================
+   Project Detail Page — Frosted Glass Architecture & Clean Spacing
+   ========================================================================== */
+
+.project-detail-page {
+  background: var(--ti-bg);
+  color: #fff;
+}
+
+.project-detail-page main > section {
+  background-color: var(--ti-bg);
+}
+
+.pd-hero .hero-grid-overlay {
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(78, 168, 255, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(78, 168, 255, 0.05) 1px, transparent 1px);
+  background-size: 48px 48px;
+  mask-image: linear-gradient(180deg, #000 35%, transparent 90%);
+  pointer-events: none;
+}
+
+/* Unified Hero Showcase Card */
+.pd-hero-card,
+.pd-stage-card,
+.pd-side-card,
+.pd-other-card {
+  position: relative;
+  border-radius: 1.35rem;
+  border: 1px solid rgba(186, 214, 250, 0.22);
+  background:
+    linear-gradient(155deg, rgba(255, 255, 255, 0.12), rgba(255, 255, 255, 0.03) 48%, rgba(78, 168, 255, 0.06)),
+    rgba(13, 39, 77, 0.72);
+  backdrop-filter: blur(20px) saturate(1.25);
+  -webkit-backdrop-filter: blur(20px) saturate(1.25);
+  box-shadow:
+    0 22px 48px rgba(4, 18, 42, 0.34),
+    inset 0 1px 0 rgba(255, 255, 255, 0.14);
+  overflow: hidden;
+  isolation: isolate;
+}
+
+.pd-anim-card {
+  transition: transform 0.35s var(--ti-ease), border-color 0.35s ease, box-shadow 0.4s ease;
+}
+
+.pd-anim-card::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: radial-gradient(
+    380px circle at var(--mx, 50%) var(--my, 20%),
+    rgba(126, 200, 255, 0.16),
+    rgba(68, 182, 73, 0.07) 42%,
+    transparent 72%
+  );
+  opacity: 0;
+  transition: opacity 0.35s ease;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.pd-anim-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(78, 168, 255, 0.5);
+  box-shadow:
+    0 26px 54px rgba(4, 18, 42, 0.42),
+    0 0 32px rgba(78, 168, 255, 0.16),
+    inset 0 1px 0 rgba(255, 255, 255, 0.22);
+}
+
+.pd-anim-card:hover::after {
+  opacity: 1;
+}
+
+.pd-hero-media {
+  position: relative;
+  height: 15.5rem;
+  background: #081c3a;
+  overflow: hidden;
+}
+
+.pd-hero-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.9s var(--ti-ease);
+}
+
+.pd-hero-card:hover .pd-hero-img {
+  transform: scale(1.05);
+}
+
+.pd-hero-scan {
+  position: absolute;
+  inset: -45% 0;
+  background: linear-gradient(180deg, transparent 0%, rgba(78, 168, 255, 0.14) 48%, rgba(68, 182, 73, 0.12) 52%, transparent 100%);
+  pointer-events: none;
+  animation: pdScanSweep 6.8s ease-in-out infinite;
+  z-index: 1;
+}
+
+@keyframes pdScanSweep {
+  0%, 100% { transform: translateY(-30%); opacity: 0.35; }
+  50% { transform: translateY(30%); opacity: 0.78; }
+}
+
+.pd-meta-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.65rem;
+  padding: 0.9rem;
+  border-top: 1px solid rgba(186, 214, 250, 0.14);
+  background: rgba(8, 27, 56, 0.55);
+}
+
+.pd-meta-item {
+  padding: 0.6rem 0.7rem;
+  border-radius: 0.85rem;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(186, 214, 250, 0.14);
+  min-width: 0;
+}
+
+.pd-meta-label {
+  display: block;
+  font-family: var(--ti-mono);
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #9BB7DC;
+}
+
+.pd-meta-value {
+  margin-top: 0.25rem;
+  font-size: 0.78rem;
+  font-weight: 700;
+  line-height: 1.35;
+  color: #fff;
+  word-break: break-word;
+}
+
+.pd-meta-value--accent {
+  color: #6EE773;
+}
+
+/* Case Study 01-04 Ordered Cards */
+.pd-stage-card {
+  display: flex;
+  flex-direction: column;
+  gap: 1.15rem;
+  padding: 1.5rem 1.45rem;
+  height: 100%;
+}
+
+.pd-stage-card::before,
+.pd-cta-card::before {
+  content: '';
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 3px;
+  border-radius: 1.35rem 1.35rem 0 0;
+  background: linear-gradient(90deg, #005AAA, #4EA8FF);
+  pointer-events: none;
+  z-index: 3;
+}
+
+.pd-stage-card--green::before,
+.pd-cta-card::before {
+  background: linear-gradient(90deg, #44B649, #4EA8FF);
+}
+
+.pd-stage-card__head {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.9rem;
+}
+
+.pd-icon-chip {
+  width: 2.7rem;
+  height: 2.7rem;
+  border-radius: 0.85rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  color: #fff;
+  background: linear-gradient(135deg, #005AAA 0%, #4EA8FF 100%);
+  border: 1px solid rgba(186, 214, 250, 0.32);
+  box-shadow: 0 10px 22px -6px rgba(0, 90, 170, 0.55);
+}
+
+.pd-icon-chip--green {
+  background: linear-gradient(135deg, #1E7E34 0%, #44B649 100%);
+  box-shadow: 0 10px 22px -6px rgba(68, 182, 73, 0.45);
+}
+
+.pd-icon-chip svg {
+  width: 1.25rem;
+  height: 1.25rem;
+}
+
+.pd-step-pill {
+  display: inline-flex;
+  align-items: center;
+  font-family: var(--ti-mono);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #6BB8FF;
+}
+
+.pd-step-pill--green {
+  color: #7EE882;
+}
+
+/* Sidebar Cards */
+.pd-side-card {
+  padding: 1.5rem;
+}
+
+.pd-cta-card {
+  background:
+    linear-gradient(155deg, rgba(68, 182, 73, 0.12), rgba(78, 168, 255, 0.08)),
+    rgba(13, 39, 77, 0.8);
+}
+
+/* Responsive Adjustments */
+@media (max-width: 639px) {
+  .pd-hero-media {
+    height: 13rem;
+  }
+
+  .pd-meta-grid {
+    grid-template-columns: 1fr;
+    gap: 0.5rem;
+  }
+
+  .pd-meta-item {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 0.75rem;
+    padding: 0.55rem 0.75rem;
+  }
+
+  .pd-meta-value {
+    margin-top: 0;
+    text-align: right;
+  }
+
+  .pd-stage-card,
+  .pd-side-card {
+    padding: 1.25rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pd-hero-scan,
+  .pd-hero-img {
+    animation: none !important;
+    transition: none !important;
+  }
+}

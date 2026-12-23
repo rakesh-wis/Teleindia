@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us | Teleindia Networks Private Limited</title>
+  <meta name="description"
+    content="Let's Connect. Let's Build Together. Reach Teleindia offices in Bengaluru, Singapore and the UAE." />
+  <meta property="og:title" content="Contact Us | Teleindia" />
+  <meta property="og:description"
+    content="Connect with our team to discuss your requirements, explore our capabilities or learn more about our services." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/images/hero-telecom-noc.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Poppins:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="assets/css/common.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="assets/css/theme.css" />
+  <link rel="stylesheet" href="assets/css/animation.css" />
+  <link rel="stylesheet" href="assets/css/pages/contact.css" />
+</head>
+
+<body class="contact-page antialiased">
+
+  <div id="site-header"></div>
+
+  <main>
+    <!-- Hero -->
+    <section class="page-hero contact-hero relative overflow-hidden" aria-label="Contact hero">
+      <div class="ti-aurora-layer" aria-hidden="true">
+        <div class="ti-aurora-wave ti-aurora-wave--blue"></div>
+        <div class="ti-aurora-wave ti-aurora-wave--green"></div>
+        <div class="ti-light-streak"></div>
+      </div>
+      <div class="hero-grid-overlay" aria-hidden="true"></div>
+
+      <div
+        class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+        <div class="lg:col-span-7 space-y-5" data-reveal="up">
+          <nav class="flex items-center gap-2 text-xs font-mono-tech uppercase tracking-widest text-ti-muted"
+            aria-label="Breadcrumb">
+            <a href="index.html" class="hover:text-ti-accent transition-colors">Home</a>
+            <span>/</span>
+            <span class="text-ti-highlight">Contact</span>
+          </nav>
+          <h1 class="ti-page-title">
+            Let's Connect. <span class="ti-gradient-text">Let's Build Together.</span>
+          </h1>
+          <div class="space-y-3 text-sm sm:text-base text-slate-200 max-w-2xl leading-relaxed">
+            <p>Whether you are exploring a new project, looking for network infrastructure support or interested in
+              working with Teleindia, we would be happy to hear from you.</p>
+            <p>Connect with our team to discuss your requirements, explore our capabilities or learn more about our
+              services.</p>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5" data-reveal="right" data-delay="80">
+          <div class="contact-hero-frame contact-anim-card">
+            <img src="assets/images/contact-support-call.jpg" alt="Teleindia Indian telecom support engineer"
+              class="contact-hero-img w-full h-full object-cover object-top" width="640" height="400" loading="eager" />
+            <span class="contact-hero-scan" aria-hidden="true"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Send Us an Enquiry + Map + Stay Connected -->
+    <section id="contact-form" class="section-pad">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+        <!-- Left Merged Stack: Overlay Image Card + Map + Stay Connected -->
+        <div class="lg:col-span-5 flex flex-col gap-5" data-reveal="left">
+
+          <div class="contact-map-wrap contact-anim-card overflow-hidden">
+
+            <iframe
+              src="https://www.google.com/maps/d/u/0/embed?mid=1vXXCdOb0RpQAYdzAILj1d8WpL7OJJIM&ehbc=2E312F&noprof=1"
+              width="100%" height="620" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+          </div>
+
+          <div id="stay-connected" class="contact-social-band contact-anim-card p-6 space-y-4 mt-auto">
+            <div class="space-y-1.5">
+              <h3 class="font-display text-lg font-bold text-white">Stay Connected</h3>
+              <p class="text-xs sm:text-sm text-ti-muted leading-relaxed">
+                Follow Teleindia on our official social media channels for company updates, industry insights, events
+                and announcements
+              </p>
+            </div>
+            <div id="contact-social-links" class="flex flex-wrap items-center gap-3"></div>
+          </div>
+        </div>
+
+        <!-- Right Frosted Glass Form -->
+        <div class="lg:col-span-7" data-reveal="right">
+          <div class="contact-form-panel contact-anim-card p-7 sm:p-9 h-full">
+            <div id="contact-success-box"
+              class="hidden mb-6 p-5 rounded-2xl border border-ti-highlight/30 bg-ti-highlight/10"></div>
+            <form id="contact-enquiry-form" class="space-y-5" novalidate>
+              <div class="space-y-2">
+                <h2 class="ti-section-title">Send Us an Enquiry</h2>
+                <div class="brand-accent-bar"></div>
+                <p class="text-sm sm:text-base text-slate-100 leading-relaxed">
+                  Please share your details and requirements. Our team will get in touch with you.
+                </p>
+              </div>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                <div>
+                  <label for="eq-name" class="ti-label">Full Name <span
+                      class="text-[#ff0000] text-base">*</span></label>
+                  <input id="eq-name" type="text" required placeholder="Full Name" class="ti-input"
+                    autocomplete="name" />
+                </div>
+                <div>
+                  <label for="eq-company" class="ti-label">Company Name <span
+                      class="text-[#ff0000] text-base">*</span></label>
+                  <input id="eq-company" type="text" required placeholder="Company Name" class="ti-input"
+                    autocomplete="organization" />
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                <div>
+                  <label for="eq-email" class="ti-label">Business Email <span
+                      class="text-[#ff0000] text-base">*</span></label>
+                  <input id="eq-email" type="email" required placeholder="Business Email" class="ti-input"
+                    autocomplete="email" />
+                </div>
+                <div>
+                  <label for="eq-phone" class="ti-label">Contact Number</label>
+                  <input id="eq-phone" type="tel" placeholder="Contact Number" class="ti-input" autocomplete="tel" />
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                <div>
+                  <label for="eq-country" class="ti-label">Country</label>
+                  <input id="eq-country" type="text" placeholder="Country" class="ti-input"
+                    autocomplete="country-name" />
+                </div>
+                <div>
+                  <label for="eq-enquiry-type" class="ti-label">Enquiry Type <span
+                      class="text-[#ff0000] text-base">*</span></label>
+                  <select id="eq-enquiry-type" required class="ti-select">
+                    <option value="">Select Enquiry Type</option>
+                    <option value="Business & Service Enquiries">Business &amp; Service Enquiries</option>
+                    <option value="Project & Partnership Enquiries">Project &amp; Partnership Enquiries</option>
+                    <option value="General Enquiries">General Enquiries</option>
+                  </select>
+                </div>
+              </div>
+
+              <div>
+                <label for="eq-subject" class="ti-label">Subject <span class="text-[#ff0000] text-base">*</span></label>
+                <input id="eq-subject" type="text" required placeholder="Subject" class="ti-input" />
+              </div>
+
+              <div>
+                <label for="eq-message" class="ti-label">Message <span class="text-[#ff0000] text-base">*</span></label>
+                <textarea id="eq-message" rows="5" required class="ti-textarea" placeholder="Message"></textarea>
+              </div>
+
+              <button type="submit" id="contact-submit-btn"
+                class="btn-primary btn-magnetic w-full sm:w-auto contact-submit-btn">
+                <span class="contact-submit-label">Submit Enquiry</span>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Our Offices -->
+    <section id="contact-offices" class="section-pad pb-8 lg:pb-16">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
+        <div data-reveal="up">
+          <h2 class="ti-section-title">Our Offices</h2>
+        </div>
+
+        <div id="contact-offices-grid" class="grid grid-cols-1 md:grid-cols-3 gap-6"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js" defer></script>
+  <script src="assets/js/site-data.js"></script>
+  <script src="assets/js/animation.js" defer></script>
+  <script src="assets/js/animations.js" defer></script>
+  <script src="assets/js/common.js" defer></script>
+  <script src="assets/js/pages/contact.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+</body>
+
+</html>

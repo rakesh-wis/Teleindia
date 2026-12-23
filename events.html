@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Events &amp; Engagements | Teleindia Networks Private Limited</title>
+  <meta name="description"
+    content="Discover Teleindia's industry engagements, technical showcases, HSE workshops, employee celebrations and CSR community initiatives across India, Singapore and UAE." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Poppins:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="assets/css/common.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="assets/css/theme.css" />
+  <link rel="stylesheet" href="assets/css/animation.css" />
+  <link rel="stylesheet" href="assets/css/pages/events.css" />
+</head>
+
+<body class="events-page antialiased">
+
+  <div id="site-header"></div>
+
+  <main>
+    <!-- Hero Banner -->
+    <section class="page-hero relative">
+      <div class="ti-aurora-layer" aria-hidden="true">
+        <div class="ti-aurora-wave ti-aurora-wave--blue"></div>
+        <div class="ti-aurora-wave ti-aurora-wave--green"></div>
+      </div>
+      <div class="absolute inset-0 bg-teleindia-grid opacity-30 pointer-events-none" aria-hidden="true"></div>
+      <div class="container-ti relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+        <div class="lg:col-span-7 space-y-5" data-reveal="up">
+          <nav class="ti-breadcrumb" aria-label="Breadcrumb">
+            <a href="index.html">Home</a>
+            <span aria-hidden="true">/</span>
+            <a href="insights.html">Insights</a>
+            <span aria-hidden="true">/</span>
+            <span class="text-ti-accent">Events</span>
+          </nav>
+          <h1 class="ti-page-title">
+            Events, Engagements <span class="ti-gradient-text">&amp; Community Impact</span>
+          </h1>
+          <p class="ti-section-lead">
+            Explore our interactive events calendar across Internal employee forums, HSE workshops and CSR initiatives
+            alongside External technical showcases, industry summits and partner briefings.
+          </p>
+          <div class="pt-2 flex flex-wrap gap-3">
+            <a href="#events-grid-section" class="btn-primary"><span>Explore Event Calendar</span></a>
+            <a href="news.html" class="btn-outline-light"><span>Press &amp; Newsroom</span></a>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5" data-reveal="right" data-delay="100">
+          <div class="ti-card-rich bg-white/10 backdrop-blur-md border-white/20 overflow-hidden text-white">
+            <div class="ti-card-media h-48">
+              <img src="assets/images/hero-telecom-network.jpg" alt="Teleindia Optical &amp; MOFN Network Showcase" />
+              <div class="ti-card-media-overlay"></div>
+              <div class="absolute top-3.5 left-3.5 right-3.5 flex items-center justify-between">
+                <span class="px-3 py-1 rounded-full bg-ti-green text-white text-xs font-bold">External Event &middot;
+                  Featured</span>
+                <span class="px-2.5 py-1 rounded-md bg-ti-navy/85 font-mono-tech text-xs text-sky-200">Dec 12,
+                  2026</span>
+              </div>
+            </div>
+            <div class="p-6 space-y-3">
+              <h2 class="font-display text-xl font-bold">High-Capacity 100G / 400G Optical &amp; MOFN Technical Showcase
+              </h2>
+              <p class="text-xs sm:text-sm text-slate-200">Sharing engineering insights from Delhi-NCR, Chennai and Pune
+                deployments with partners and hyperscale teams.</p>
+              <div class="pt-1 flex flex-wrap gap-2.5">
+                <a href="event-detail.html?event=mofn-400g-engineering-summit" class="btn-green text-xs">
+                  <span>View Event Details</span>
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6l6 6-6 6" />
+                  </svg>
+                </a>
+                <button type="button" class="btn-outline-light text-xs rsvp-trigger"
+                  data-evt-title="High-Capacity 100G / 400G Optical &amp; MOFN Technical Showcase">
+                  Request Briefing
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Two Tabs (Internal Events / External Events) + Interactive Calendar & Schedule -->
+    <section id="events-grid-section" class="section-pad ti-band-elevated relative border-t border-white/5">
+      <div class="container-ti relative z-10 space-y-8">
+
+        <!-- Control Header: 2 Primary Tabs + Search -->
+        <div class="ti-toolbar flex flex-col lg:flex-row lg:items-center justify-between gap-5">
+          <div class="space-y-2">
+            <span class="text-[11px] font-mono-tech uppercase tracking-widest text-ti-blue font-bold">Browse
+              Schedule</span>
+            <div class="inline-flex flex-wrap p-1.5 rounded-2xl glass-panel gap-1.5" role="tablist"
+              aria-label="Event type tabs">
+              <button type="button" id="tab-internal-events" class="evt-type-tab" data-evt-type="internal" role="tab"
+                aria-selected="false">
+                <span class="w-2 h-2 rounded-full bg-ti-green"></span>
+                <span>Internal Events</span>
+                <span id="count-internal-events"
+                  class="px-2 py-0.5 rounded-full text-[11px] font-mono-tech bg-white/10 text-ti-muted border border-white/15">4</span>
+              </button>
+              <button type="button" id="tab-external-events" class="evt-type-tab is-active" data-evt-type="external"
+                role="tab" aria-selected="true">
+                <span class="w-2 h-2 rounded-full bg-ti-blue"></span>
+                <span>External Events</span>
+                <span id="count-external-events"
+                  class="px-2 py-0.5 rounded-full text-[11px] font-mono-tech bg-white/20 text-white">4</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="flex flex-col sm:flex-row sm:items-center gap-3 w-full lg:w-auto">
+            <button type="button" id="events-clear-date-btn"
+              class="hidden px-3.5 py-2 rounded-xl ti-badge ti-badge--accent hover:opacity-90 transition-opacity shrink-0">
+              Date: <span id="events-selected-date-label"></span> &times;
+            </button>
+            <div class="relative w-full sm:w-72">
+              <input type="search" id="events-search-input" placeholder="Search events, topics or cities..."
+                class="ti-input pl-10" />
+              <svg class="w-4 h-4 text-ti-muted absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none"
+                fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round"
+                  d="M21 21l-4.35-4.35m1.85-5.15a7 7 0 11-14 0 7 7 0 0114 0z" />
+              </svg>
+            </div>
+          </div>
+        </div>
+
+        <!-- Split Workspace: Interactive Calendar (Left) + Event Cards Grid (Right) -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+
+          <!-- Left: Interactive Event Calendar -->
+          <aside class="lg:col-span-5 space-y-5 lg:sticky lg:top-24">
+            <div class="glass-card p-6">
+              <div class="flex items-center justify-between gap-2 pb-4 border-b border-white/10">
+                <div>
+                  <h2 id="cal-month-label" class="font-display text-lg font-bold text-white">December 2026</h2>
+                </div>
+                <div class="flex items-center gap-1.5">
+                  <button type="button" id="cal-prev-month" class="cal-nav-btn" aria-label="Previous month">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" />
+                    </svg>
+                  </button>
+                  <button type="button" id="cal-today-btn"
+                    class="px-2.5 py-1.5 rounded-lg border border-white/15 text-[11px] font-mono-tech font-bold text-ti-muted hover:border-ti-accent hover:text-ti-accent transition-colors">
+                    Dec 2026
+                  </button>
+                  <button type="button" id="cal-next-month" class="cal-nav-btn" aria-label="Next month">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+                    </svg>
+                  </button>
+                </div>
+              </div>
+
+              <!-- Weekday Headers -->
+              <div class="grid grid-cols-7 gap-1.5 text-center mt-4 mb-2">
+                <span class="text-[11px] font-mono-tech font-bold text-ti-muted py-1">SUN</span>
+                <span class="text-[11px] font-mono-tech font-bold text-ti-muted py-1">MON</span>
+                <span class="text-[11px] font-mono-tech font-bold text-ti-muted py-1">TUE</span>
+                <span class="text-[11px] font-mono-tech font-bold text-ti-muted py-1">WED</span>
+                <span class="text-[11px] font-mono-tech font-bold text-ti-muted py-1">THU</span>
+                <span class="text-[11px] font-mono-tech font-bold text-ti-muted py-1">FRI</span>
+                <span class="text-[11px] font-mono-tech font-bold text-ti-muted py-1">SAT</span>
+              </div>
+
+              <!-- Dynamic Days Grid -->
+              <div id="event-calendar-days" class="grid grid-cols-7 gap-1.5"></div>
+
+              <!-- Calendar Legend -->
+              <div
+                class="mt-5 pt-4 border-t border-white/10 flex flex-wrap items-center justify-between gap-3 text-xs text-ti-muted">
+                <div class="flex flex-wrap items-center gap-3">
+                  <span class="inline-flex items-center gap-1.5 font-medium">
+                    <span class="w-3 h-3 rounded-full bg-ti-blue inline-block"></span>
+                    <span>External Event</span>
+                  </span>
+                  <span class="inline-flex items-center gap-1.5 font-medium">
+                    <span class="w-3 h-3 rounded-full bg-ti-green inline-block"></span>
+                    <span>Internal Event</span>
+                  </span>
+                </div>
+                <span class="text-[11px] text-slate-400 font-mono-tech">Click a highlighted date</span>
+              </div>
+            </div>
+
+            <!-- Selected Date Spotlight Card -->
+            <div id="calendar-date-spotlight" class="glass-card ti-band-dark p-6 relative overflow-hidden">
+              <div class="relative z-10 space-y-3" id="calendar-spotlight-content"></div>
+            </div>
+          </aside>
+
+          <!-- Right: Events Listing Grid -->
+          <div class="lg:col-span-7 space-y-6">
+            <div class="flex flex-wrap items-center justify-between gap-3">
+              <div>
+                <h2 id="events-active-tab-heading" class="ti-section-title">External Events</h2>
+                <p id="events-active-tab-subtitle" class="text-sm text-ti-muted mt-0.5">Technical summits, customer
+                  briefings and partner forums.</p>
+              </div>
+              <span id="events-count-pill" class="ti-badge ti-badge--accent">4 Events</span>
+            </div>
+
+            <div id="events-listing-grid" class="grid grid-cols-1 md:grid-cols-2 gap-6"></div>
+            <div id="events-pagination" class="pt-2"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CSR & Community Impact Strip -->
+    <section class="section-pad pb-8 lg:pb-16 ti-band-surface relative border-t border-white/5">
+      <div class="container-ti relative z-10">
+        <div class="max-w-2xl mb-10" data-reveal="up">
+          <h2 class="ti-section-title">Creating Impact Beyond Business</h2>
+          <p class="mt-3 text-ti-muted text-sm sm:text-base">Small Contributions. Meaningful Impact. Our focus areas
+            supporting positive change in the communities we serve:</p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+          <div class="glass-card p-6 border-t-2 border-t-ti-accent" data-reveal="up" data-delay="0">
+            <span class="text-[11px] font-mono-tech font-bold text-ti-accent">01 &middot; EDUCATION</span>
+            <h3 class="font-display font-bold text-lg text-white mt-1">Education &amp; Learning</h3>
+            <p class="text-sm text-ti-muted mt-2">Supporting educational opportunities and access to digital learning.
+            </p>
+          </div>
+          <div class="glass-card p-6 border-t-2 border-t-ti-highlight" data-reveal="up" data-delay="60">
+            <span class="text-[11px] font-mono-tech font-bold text-ti-highlight">02 &middot; ACCESS</span>
+            <h3 class="font-display font-bold text-lg text-white mt-1">Digital Inclusion</h3>
+            <p class="text-sm text-ti-muted mt-2">Helping improve access to learning through digital resources and
+              equipment.</p>
+          </div>
+          <div class="glass-card p-6 border-t-2 border-t-ti-highlight" data-reveal="up" data-delay="120">
+            <span class="text-[11px] font-mono-tech font-bold text-ti-highlight">03 &middot; PLANET</span>
+            <h3 class="font-display font-bold text-lg text-white mt-1">Environmental Care</h3>
+            <p class="text-sm text-ti-muted mt-2">Contributing to plantation and environmental initiatives across
+              regions.</p>
+          </div>
+          <div class="glass-card p-6 border-t-2 border-t-ti-accent" data-reveal="up" data-delay="180">
+            <span class="text-[11px] font-mono-tech font-bold text-ti-accent">04 &middot; SOCIETY</span>
+            <h3 class="font-display font-bold text-lg text-white mt-1">Community Development</h3>
+            <p class="text-sm text-ti-muted mt-2">Supporting initiatives that contribute to community well-being and
+              shared progress.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Event RSVP / Briefing Request Modal -->
+  <div id="event-rsvp-modal" class="event-modal" role="dialog" aria-modal="true" aria-labelledby="rsvp-event-title">
+    <div class="glass-card max-w-lg w-full p-7 sm:p-8 relative">
+      <button type="button" id="rsvp-modal-close"
+        class="absolute top-5 right-5 p-2 rounded-lg text-ti-muted hover:text-white hover:bg-white/10"
+        aria-label="Close briefing form">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+        </svg>
+      </button>
+      <span class="text-xs font-mono-tech uppercase tracking-wider text-ti-green-dark font-bold">Event &amp; Engagement
+        Desk</span>
+      <h3 id="rsvp-event-title" class="font-display text-xl font-bold text-white mt-1 pr-8">Request Briefing</h3>
+
+      <form id="event-rsvp-form" class="mt-5 space-y-4">
+        <input type="hidden" id="rsvp-event-input" />
+        <div>
+          <label class="ti-label" for="rsvp-name">Full Name *</label>
+          <input id="rsvp-name" type="text" required placeholder="Your full name" class="ti-input" />
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div>
+            <label class="ti-label" for="rsvp-email">Business Email *</label>
+            <input id="rsvp-email" type="email" required placeholder="you@company.com" class="ti-input" />
+          </div>
+          <div>
+            <label class="ti-label" for="rsvp-org">Organisation *</label>
+            <input id="rsvp-org" type="text" required placeholder="Company name" class="ti-input" />
+          </div>
+        </div>
+        <div>
+          <label class="ti-label" for="rsvp-notes">Notes or Topics of Interest</label>
+          <textarea id="rsvp-notes" rows="2" placeholder="Share any questions or session interests..."
+            class="ti-textarea"></textarea>
+        </div>
+        <button type="submit" class="btn-primary w-full text-sm"><span>Confirm Request</span></button>
+      </form>
+    </div>
+  </div>
+
+  <div id="site-footer"></div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js" defer></script>
+  <script src="assets/js/site-data.js"></script>
+  <script src="assets/js/animation.js" defer></script>
+  <script src="assets/js/animations.js" defer></script>
+  <script src="assets/js/common.js" defer></script>
+  <script src="assets/js/pages/events.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+</body>
+
+</html>

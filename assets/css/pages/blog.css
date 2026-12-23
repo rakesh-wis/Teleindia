@@ -1,0 +1,20 @@
+/* Blog listing — dark glass */
+
+.blog-page {
+  background: var(--ti-bg);
+  color: #fff;
+}
+
+.blog-featured-card {
+  border: 1px solid var(--ti-glass-border);
+  border-radius: var(--ti-radius);
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.08), rgba(255, 255, 255, 0.02));
+  backdrop-filter: blur(18px);
+  overflow: hidden;
+  transition: border-color 0.35s var(--ti-ease), box-shadow 0.35s var(--ti-ease);
+}
+
+.blog-featured-card:hover {
+  border-color: rgba(0, 212, 255, 0.35);
+  box-shadow: var(--ti-glow-soft);
+}

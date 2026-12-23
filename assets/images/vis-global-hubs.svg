@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <defs>
+    <linearGradient id="ghBg" x1="0" y1="0" x2="800" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#021327"/>
+      <stop offset="50%" stop-color="#04264D"/>
+      <stop offset="100%" stop-color="#004C94"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#ghBg)"/>
+  <!-- World Lat/Lon Arc Grid -->
+  <g stroke="#38BDF8" opacity="0.16" stroke-width="1.2">
+    <ellipse cx="400" cy="225" rx="310" ry="150"/>
+    <ellipse cx="400" cy="225" rx="200" ry="150"/>
+    <ellipse cx="400" cy="225" rx="90" ry="150"/>
+    <path d="M90 225 H710 M130 155 H670 M130 295 H670"/>
+  </g>
+  <!-- International Connectivity Arcs: UAE <-> India HQ <-> Singapore -->
+  <path d="M180 220 C275 110, 345 120, 408 232" stroke="#38BDF8" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M408 232 C495 130, 565 135, 636 248" stroke="#44B649" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M180 220 C340 330, 490 325, 636 248" stroke="#44B649" stroke-width="2" stroke-dasharray="8 7" opacity="0.75"/>
+  <!-- Hub 1: UAE (Sharjah) -->
+  <g>
+    <circle cx="180" cy="220" r="24" fill="#38BDF8" opacity="0.22"/>
+    <circle cx="180" cy="220" r="9" fill="#38BDF8" stroke="#FFFFFF" stroke-width="2.5"/>
+    <rect x="118" y="256" width="124" height="46" rx="10" fill="#062447" stroke="#38BDF8" stroke-width="1.5"/>
+    <rect x="134" y="270" width="44" height="7" rx="3.5" fill="#38BDF8"/>
+    <rect x="134" y="284" width="88" height="7" rx="3.5" fill="#FFFFFF" opacity="0.8"/>
+  </g>
+  <!-- Hub 2: India HQ (Bengaluru) -->
+  <g>
+    <circle cx="408" cy="232" r="32" fill="#44B649" opacity="0.25"/>
+    <circle cx="408" cy="232" r="12" fill="#44B649" stroke="#FFFFFF" stroke-width="3"/>
+    <rect x="334" y="96" width="148" height="54" rx="12" fill="#06284F" stroke="#44B649" stroke-width="2"/>
+    <circle cx="354" cy="123" r="5" fill="#44B649"/>
+    <rect x="368" y="113" width="64" height="8" rx="4" fill="#44B649"/>
+    <rect x="368" y="128" width="96" height="8" rx="4" fill="#FFFFFF" opacity="0.9"/>
+  </g>
+  <!-- Hub 3: Singapore -->
+  <g>
+    <circle cx="636" cy="248" r="24" fill="#44B649" opacity="0.22"/>
+    <circle cx="636" cy="248" r="9" fill="#44B649" stroke="#FFFFFF" stroke-width="2.5"/>
+    <rect x="574" y="284" width="124" height="46" rx="10" fill="#062447" stroke="#44B649" stroke-width="1.5"/>
+    <rect x="590" y="298" width="54" height="7" rx="3.5" fill="#44B649"/>
+    <rect x="590" y="312" width="88" height="7" rx="3.5" fill="#FFFFFF" opacity="0.8"/>
+  </g>
+</svg>

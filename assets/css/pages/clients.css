@@ -1,0 +1,50 @@
+/* Clients — Premium Dark Glass */
+
+.clients-page {
+  background: transparent;
+}
+
+.clients-hero .hero-grid-overlay {
+  position: absolute;
+  inset: 0;
+  background-image: linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+  background-size: 48px 48px;
+  mask-image: linear-gradient(180deg, #000 25%, transparent 90%);
+  pointer-events: none;
+}
+
+.client-filter-btn {
+  padding: 0.45rem 0.95rem;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--ti-text-2);
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid var(--ti-glass-border);
+  transition: border-color 0.25s ease, color 0.25s ease, background 0.25s ease;
+}
+
+.client-filter-btn:hover,
+.client-filter-btn.active {
+  background: rgba(0, 229, 168, 0.1);
+  border-color: rgba(0, 229, 168, 0.4);
+  color: var(--ti-highlight);
+}
+
+.client-stat-pill {
+  padding: 0.75rem;
+  border-radius: 0.85rem;
+  background: rgba(8, 13, 24, 0.75);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(8px);
+}
+
+.cable-pill {
+  transition: border-color 0.25s ease, color 0.25s ease;
+}
+
+.cable-pill:hover {
+  border-color: rgba(0, 212, 255, 0.4);
+  color: var(--ti-accent);
+}

@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Industry Solutions | Teleindia Networks Private Limited</title>
+  <meta name="description"
+    content="Sector-specific telecom engineering, optical integration and managed service capabilities by Teleindia." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Poppins:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="assets/css/common.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="assets/css/theme.css" />
+  <link rel="stylesheet" href="assets/css/animation.css" />
+  <link rel="stylesheet" href="assets/css/pages/industry-detail.css" />
+</head>
+
+<body class="id-page-shell antialiased">
+
+  <div id="site-header"></div>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="page-hero id-band-dark relative overflow-hidden">
+      <div class="ti-aurora-layer" aria-hidden="true">
+        <div class="ti-aurora-wave ti-aurora-wave--blue"></div>
+        <div class="ti-aurora-wave ti-aurora-wave--green"></div>
+        <div class="ti-light-streak"></div>
+      </div>
+      <div class="id-hero-grid" aria-hidden="true"></div>
+
+      <div
+        class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+        <div class="lg:col-span-7 space-y-5" data-reveal="up">
+          <nav class="flex flex-wrap items-center gap-2 text-xs font-mono-tech uppercase tracking-widest text-ti-green"
+            aria-label="Breadcrumb">
+            <a href="index.html" class="hover:underline text-slate-300">Home</a>
+            <span>/</span>
+            <a href="industries.html" class="hover:underline text-slate-300">Industries</a>
+            <span>/</span>
+            <span id="ind-breadcrumb">Industry</span>
+          </nav>
+
+          <h1 id="ind-name" class="ti-page-title"></h1>
+          <p id="ind-subtitle" class="text-lg sm:text-xl font-semibold text-ti-green"></p>
+          <p id="ind-overview" class="text-slate-100 leading-relaxed"></p>
+          <p id="ind-hero-body" class="text-sm sm:text-base text-slate-300 leading-relaxed"></p>
+
+          <div class="pt-2 flex flex-wrap gap-3">
+            <a href="services.html" class="btn-green">Explore Our Solutions &rarr;</a>
+            <a href="projects.html" class="btn-outline-light">View Our Projects &rarr;</a>
+            <a href="contact.html" class="btn-outline-light">Contact Us &rarr;</a>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5" data-reveal="right" data-delay="90">
+          <div class="id-hero-visual-wrap relative">
+            <div class="id-hero-glow" aria-hidden="true"></div>
+            <div class="id-hero-frame id-anim-card relative z-10">
+              <img id="ind-hero-image" src="assets/images/telecom-tower-field.jpg" alt="Industry Sector Visual"
+                class="id-hero-img w-full h-full object-cover object-center" />
+              <div class="ti-card-media-overlay opacity-35"></div>
+              <span class="id-hero-orbit" aria-hidden="true"></span>
+              <span class="id-hero-scan" aria-hidden="true"></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sticky Sector Switcher -->
+    <nav class="industry-switcher-sticky" aria-label="Switch industry sector">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 flex items-center gap-2 overflow-x-auto"
+        id="industry-switcher-bar"></div>
+    </nav>
+
+    <!-- Sector Capabilities Grid -->
+    <section class="id-section section-pad">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10" data-reveal="up">
+          <div class="max-w-2xl">
+            <h2 id="ind-capabilities-title" class="ti-section-title"></h2>
+            <div class="brand-accent-bar mt-4"></div>
+          </div>
+          <span id="ind-cap-count"
+            class="px-4 py-1.5 rounded-full bg-white/10 border border-white/15 text-ti-accent font-mono-tech text-xs font-bold shrink-0"></span>
+        </div>
+        <div id="ind-capabilities-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6"></div>
+      </div>
+    </section>
+
+    <!-- Our Approach & Sector Closing Visual Split -->
+    <section class="id-section section-pad overflow-hidden">
+      <div
+        class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-7 items-stretch relative z-10">
+        <!-- Our Approach Full-Bleed BG Image + Frosted Glass Overlay Box -->
+        <article class="lg:col-span-7 id-approach-panel id-anim-card" data-reveal="left">
+          <img id="ind-approach-bg" src="assets/images/ind-approach-telecom.jpg" alt="" aria-hidden="true"
+            class="id-approach-panel__bg" loading="lazy" />
+          <div class="id-approach-panel__scrim" aria-hidden="true"></div>
+          <span class="id-approach-panel__orb id-approach-panel__orb--a" aria-hidden="true"></span>
+          <span class="id-approach-panel__orb id-approach-panel__orb--b" aria-hidden="true"></span>
+          <span class="id-hero-scan" aria-hidden="true"></span>
+
+          <div class="id-approach-panel__overlay">
+            <div class="id-approach-glass-box">
+              <div class="inline-flex items-center gap-2 mb-3">
+                <span class="w-2.5 h-2.5 rounded-full bg-ti-green animate-signal"></span>
+                <span class="h-[2px] w-10 rounded-full bg-gradient-to-r from-[#4EA8FF] to-[#44B649]"></span>
+              </div>
+              <h2 id="ind-approach-title" class="ti-section-title">Our Approach</h2>
+              <div class="brand-accent-bar mt-3"></div>
+              <div id="ind-approach-paragraphs"
+                class="mt-4 space-y-3.5 text-slate-100 leading-relaxed text-sm sm:text-base"></div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Closing Action Glass Panel -->
+        <article class="lg:col-span-5 id-closing-panel id-anim-card" data-reveal="right">
+          <div class="id-closing-panel__inner">
+            <div class="id-closing-orbit" aria-hidden="true">
+              <span class="id-closing-orbit__ring id-closing-orbit__ring--1"></span>
+              <span class="id-closing-orbit__ring id-closing-orbit__ring--2"></span>
+              <span class="id-closing-orbit__core">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
+                </svg>
+              </span>
+            </div>
+
+            <div class="space-y-3 text-center">
+              <h2 id="ind-closing-title" class="font-display text-xl sm:text-2xl font-bold text-white leading-tight">
+              </h2>
+              <p id="ind-closing-body" class="text-ti-muted text-sm sm:text-base leading-relaxed"></p>
+            </div>
+
+            <div class="w-full space-y-2.5 pt-2">
+              <a href="services.html" class="btn-primary id-cta-btn w-full justify-center text-sm">Explore Our Solutions
+                &rarr;</a>
+              <a href="projects.html" class="btn-outline-light id-cta-btn w-full justify-center text-sm">View Our
+                Projects &rarr;</a>
+              <a href="contact.html" class="btn-green id-cta-btn w-full justify-center text-sm">Contact Us &rarr;</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Relevant Services Visual Cards -->
+    <section class="id-section section-pad pb-10 lg:pb-16">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10" data-reveal="up">
+          <div>
+            <h2 class="ti-section-title">Product &amp; Services</h2>
+          </div>
+          <a href="services.html" class="btn-primary text-sm shrink-0">Explore Our Solutions &rarr;</a>
+        </div>
+        <div id="ind-related-services" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js" defer></script>
+  <script src="assets/js/site-data.js"></script>
+  <script src="assets/js/animation.js" defer></script>
+  <script src="assets/js/animations.js" defer></script>
+  <script src="assets/js/common.js" defer></script>
+  <script src="assets/js/pages/industry-detail.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+</body>
+
+</html>

@@ -1,0 +1,59 @@
+/* Blog detail — dark glass */
+
+.blog-detail-page {
+  background: var(--ti-bg);
+  color: #fff;
+}
+
+.reading-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 3px;
+  width: 0%;
+  z-index: 110;
+  background: linear-gradient(90deg, var(--ti-accent), var(--ti-highlight));
+  box-shadow: 0 0 12px rgba(0, 212, 255, 0.45);
+}
+
+.article-prose p {
+  font-size: 1.025rem;
+  line-height: 1.8;
+  color: var(--ti-text-2);
+}
+
+.article-prose h2 {
+  color: #fff;
+}
+
+.article-toc-link {
+  display: block;
+  padding: 0.45rem 0.75rem;
+  border-left: 2px solid rgba(255, 255, 255, 0.12);
+  font-size: 0.85rem;
+  color: var(--ti-text-2);
+  transition: all 0.2s ease;
+}
+
+.article-toc-link:hover {
+  border-left-color: var(--ti-accent);
+  color: var(--ti-accent);
+  background: rgba(0, 212, 255, 0.06);
+}
+
+#bd-highlights li {
+  color: var(--ti-text-2);
+}
+
+.highlight-check {
+  margin-top: 0.125rem;
+  width: 1.25rem;
+  height: 1.25rem;
+  border-radius: 999px;
+  background: rgba(0, 229, 168, 0.15);
+  color: var(--ti-highlight);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}

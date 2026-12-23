@@ -1,0 +1,82 @@
+/* Insights hub — dark glass */
+
+.ins-page-shell {
+  background: var(--ti-bg);
+  color: #fff;
+}
+
+.ins-hero-visual-wrap {
+  animation: insHeroFloat 6.5s ease-in-out infinite;
+}
+
+.ins-hero-glow {
+  position: absolute;
+  inset: -12px;
+  border-radius: 2rem;
+  background:
+    radial-gradient(circle at 25% 25%, rgba(0, 212, 255, 0.28), transparent 55%),
+    radial-gradient(circle at 80% 80%, rgba(0, 229, 168, 0.22), transparent 55%);
+  filter: blur(20px);
+  z-index: 0;
+  pointer-events: none;
+}
+
+.ins-hero-img {
+  animation: insKenBurns 14s ease-in-out infinite alternate;
+}
+
+.ins-icon-chip {
+  width: 2.65rem;
+  height: 2.65rem;
+  border-radius: 0.85rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, var(--ti-accent-2) 0%, var(--ti-accent) 55%, var(--ti-highlight) 100%);
+  color: #FFFFFF;
+  box-shadow: 0 10px 24px rgba(0, 90, 170, 0.28);
+  flex-shrink: 0;
+  transition: transform 0.3s var(--ti-ease);
+}
+
+.group:hover .ins-icon-chip,
+.insight-cat-card:hover .ins-icon-chip {
+  transform: scale(1.06) rotate(-2deg);
+}
+
+.insight-cat-card {
+  transition: transform 0.35s var(--ti-ease);
+}
+
+.ins-anim-card {
+  transform-style: preserve-3d;
+  transition: transform 0.35s var(--ti-ease), border-color 0.3s ease;
+}
+
+.ins-anim-card.ins-tilt-active {
+  transform: perspective(900px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg));
+}
+
+.ins-glass-dark-card {
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.09), rgba(255, 255, 255, 0.03));
+  border: 1px solid var(--ti-glass-border);
+  border-radius: var(--ti-radius);
+  backdrop-filter: blur(16px);
+}
+
+@keyframes insHeroFloat {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
+}
+
+@keyframes insKenBurns {
+  from { transform: scale(1); }
+  to { transform: scale(1.04); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ins-hero-visual-wrap,
+  .ins-hero-img {
+    animation: none;
+  }
+}

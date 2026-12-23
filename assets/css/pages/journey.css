@@ -1,0 +1,519 @@
+/* ==========================================================================
+   Our Journey — Flowing Sine-Wave Hexagon Roadmap (Modern Glass + Motion)
+   ========================================================================== */
+
+.hj-journey {
+  position: relative;
+  /* background: var(--ti-bg, #234574); */
+  color: #fff;
+}
+
+.hj-pin {
+  position: relative;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: clamp(3rem, 5vw, 4.75rem) 0 !important;
+  overflow: hidden;
+}
+
+.hj-ambient {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.hj-ambient__grid {
+  position: absolute;
+  inset: 0;
+  opacity: 0.24;
+  background-image:
+    linear-gradient(rgba(78, 168, 255, 0.08) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(78, 168, 255, 0.08) 1px, transparent 1px);
+  background-size: 48px 48px;
+  mask-image: radial-gradient(ellipse 75% 65% at 50% 45%, #000 25%, transparent 78%);
+}
+
+.hj-ambient__glow {
+  position: absolute;
+  width: 62vw;
+  height: 46vw;
+  left: 52%;
+  top: 12%;
+  transform: translateX(-25%);
+  /* background:
+    radial-gradient(circle at 28% 45%, rgba(0, 212, 255, 0.14), transparent 56%),
+    radial-gradient(circle at 72% 55%, rgba(68, 182, 73, 0.11), transparent 52%); */
+  filter: blur(28px);
+}
+
+.hj-head,
+.hj-foot,
+.hj-viewport {
+  position: relative;
+  z-index: 2;
+}
+
+.hj-head__row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1.5rem 2rem;
+  margin-top: 0.5rem;
+}
+
+.hj-head__copy {
+  max-width: 58rem;
+}
+
+.hj-head__meta {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.3rem;
+  min-width: 10.5rem;
+  padding: 0.85rem 1.2rem;
+  border-radius: 1.15rem;
+  background: linear-gradient(155deg, rgba(255, 255, 255, 0.12), rgba(255, 255, 255, 0.03));
+  border: 1px solid rgba(186, 214, 250, 0.22);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  box-shadow: 0 14px 30px rgba(4, 18, 42, 0.25);
+}
+
+.hj-head__step {
+  font-family: var(--ti-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #8FB8E8;
+}
+
+.hj-head__year {
+  font-family: var(--ti-display);
+  font-size: clamp(2rem, 3.8vw, 2.65rem);
+  font-weight: 800;
+  line-height: 1;
+  background: linear-gradient(120deg, #ffffff 0%, #4EA8FF 52%, #6EE773 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.hj-head__hint {
+  font-size: 0.76rem;
+  color: #BFD3EC;
+}
+
+.hj-viewport {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  padding: 1.25rem 0 1.75rem;
+  cursor: grab;
+  user-select: none;
+  touch-action: pan-y;
+}
+
+.hj-viewport.is-dragging {
+  cursor: grabbing;
+}
+
+.hj-track {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: stretch;
+  gap: clamp(2rem, 3.8vw, 3.2rem);
+  width: max-content;
+  min-height: 330px;
+  padding: 1rem max(1.5rem, calc((100vw - 80rem) / 2 + 2rem));
+  will-change: transform;
+}
+
+/* Flowing Sine-Wave Ribbon SVG */
+.hj-zigzag {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 1;
+  overflow: visible;
+}
+
+.hj-zigzag__echo {
+  stroke: rgba(78, 168, 255, 0.22);
+  stroke-width: 10;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  filter: blur(7px);
+}
+
+.hj-zigzag__base {
+  stroke: rgba(186, 214, 250, 0.26);
+  stroke-width: 2.4;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-dasharray: 6 10;
+  animation: hjDashDrift 28s linear infinite;
+}
+
+.hj-zigzag__flow {
+  stroke: url(#hjZigGrad);
+  stroke-width: 4;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+}
+
+.hj-zigzag__tip {
+  fill: #6EE773;
+  stroke: #ffffff;
+  stroke-width: 2.2;
+  filter: drop-shadow(0 0 12px rgba(110, 231, 115, 0.9));
+  opacity: 0;
+  transition: opacity 0.25s ease;
+}
+
+.hj-zigzag__tip.is-on {
+  opacity: 1;
+}
+
+@keyframes hjDashDrift {
+  to {
+    stroke-dashoffset: -160;
+  }
+}
+
+/* Milestone Stage Cards Alternating Above & Below Wave Vertices */
+.hj-card {
+  position: relative;
+  z-index: 2;
+  flex: 0 0 auto;
+  width: min(78vw, 272px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  text-align: center;
+  cursor: pointer;
+  outline: none;
+  opacity: 0.56;
+  transition:
+    opacity 0.45s cubic-bezier(0.16, 1, 0.3, 1),
+    transform 0.45s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Even: Copy sits ABOVE the wave trough, Hexagon sits on the trough */
+.hj-card.is-up {
+  flex-direction: column;
+  padding-top: 0.25rem;
+  padding-bottom: 2.6rem;
+}
+
+/* Odd: Hexagon sits on the wave crest, Copy sits BELOW */
+.hj-card.is-down {
+  flex-direction: column-reverse;
+  padding-top: 2.6rem;
+  padding-bottom: 0.25rem;
+}
+
+.hj-card.is-near {
+  opacity: 0.84;
+}
+
+.hj-card:hover,
+.hj-card:focus-visible,
+.hj-card.is-active {
+  opacity: 1;
+  z-index: 5;
+}
+
+/* Frosted Editorial Copy Block + Giant Watermark Year */
+.hj-card__copy {
+  position: relative;
+  width: 100%;
+  padding: 1.05rem 1rem 1rem;
+  border-radius: 1.15rem;
+  border: 1px solid rgba(186, 214, 250, 0.16);
+  background:
+    linear-gradient(155deg, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0.02)),
+    rgba(13, 39, 77, 0.55);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  box-shadow: 0 16px 36px rgba(4, 15, 36, 0.26);
+  overflow: hidden;
+  transition:
+    border-color 0.3s ease,
+    box-shadow 0.3s ease,
+    background 0.3s ease;
+}
+
+.hj-card.is-active .hj-card__copy,
+.hj-card:hover .hj-card__copy {
+  border-color: rgba(78, 168, 255, 0.56);
+  background:
+    linear-gradient(155deg, rgba(78, 168, 255, 0.16), rgba(68, 182, 73, 0.06)),
+    rgba(13, 39, 77, 0.8);
+  box-shadow:
+    0 20px 44px rgba(4, 15, 36, 0.36),
+    0 0 26px rgba(78, 168, 255, 0.2);
+}
+
+.hj-card.is-green.is-active .hj-card__copy,
+.hj-card.is-green:hover .hj-card__copy {
+  border-color: rgba(110, 231, 115, 0.55);
+  box-shadow:
+    0 22px 46px rgba(4, 15, 36, 0.36),
+    0 0 28px rgba(68, 182, 73, 0.2);
+}
+
+/* Huge Translucent Watermark Year (inspired by reference typography) */
+.hj-card__bg-year {
+  position: absolute;
+  right: 0.65rem;
+  bottom: -0.35rem;
+  font-family: var(--ti-display);
+  font-size: clamp(2.85rem, 4.4vw, 3.75rem);
+  font-weight: 800;
+  line-height: 0.85;
+  letter-spacing: -0.04em;
+  color: rgba(255, 255, 255, 0.06);
+  pointer-events: none;
+  user-select: none;
+  transition: color 0.35s ease, transform 0.45s ease;
+}
+
+.hj-card.is-active .hj-card__bg-year,
+.hj-card:hover .hj-card__bg-year {
+  color: rgba(78, 168, 255, 0.14);
+  transform: scale(1.04);
+}
+
+.hj-card.is-green.is-active .hj-card__bg-year,
+.hj-card.is-green:hover .hj-card__bg-year {
+  color: rgba(110, 231, 115, 0.15);
+}
+
+.hj-card__top-row {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6rem;
+}
+
+.hj-card__year {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.24rem 0.72rem;
+  border-radius: 999px;
+  font-family: var(--ti-mono);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.07em;
+  color: #fff;
+  background: linear-gradient(90deg, #005AAA, #2E8BFF);
+  box-shadow: 0 6px 14px rgba(0, 90, 170, 0.35);
+}
+
+.hj-card.is-green .hj-card__year {
+  background: linear-gradient(90deg, #278B3D, #44B649);
+  box-shadow: 0 6px 14px rgba(68, 182, 73, 0.35);
+}
+
+.hj-card__title {
+  position: relative;
+  z-index: 1;
+  margin-top: 0.65rem;
+  text-align: left;
+  font-family: var(--ti-display);
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.32;
+  color: #ffffff;
+}
+
+/* Glowing Hexagon Vertex Node Seated Directly on the Sine Wave */
+.hj-card__hex-wrap {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 78px;
+  height: 84px;
+  margin: 0.65rem auto;
+  flex-shrink: 0;
+  z-index: 4;
+}
+
+.hj-card__hex-halo {
+  position: absolute;
+  inset: -6px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(78, 168, 255, 0.42) 0%, rgba(68, 182, 73, 0.14) 52%, transparent 72%);
+  opacity: 0.55;
+  transform: scale(0.88);
+  transition: opacity 0.35s ease, transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+  pointer-events: none;
+}
+
+.hj-card.is-active .hj-card__hex-halo,
+.hj-card:hover .hj-card__hex-halo {
+  opacity: 1;
+  transform: scale(1.22);
+}
+
+.hj-card__hex {
+  position: relative;
+  width: 68px;
+  height: 74px;
+  display: grid;
+  place-items: center;
+  clip-path: polygon(50% 0%, 96% 25%, 96% 75%, 50% 100%, 4% 75%, 4% 25%);
+  background: linear-gradient(160deg, #ffffff 0%, #E7F1FC 100%);
+  color: #005AAA;
+  box-shadow: 0 12px 26px rgba(4, 15, 36, 0.4);
+  transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1), background 0.35s ease, color 0.35s ease;
+}
+
+.hj-card.is-green .hj-card__hex {
+  color: #1F8E3D;
+}
+
+.hj-card__hex svg {
+  width: 1.5rem;
+  height: 1.5rem;
+  stroke-width: 2.1;
+  transition: transform 0.35s ease;
+}
+
+.hj-card.is-active .hj-card__hex,
+.hj-card:hover .hj-card__hex {
+  transform: scale(1.05);
+  background: linear-gradient(145deg, #004E9E 0%, #0EA5E9 55%, #37A84A 100%);
+  color: #ffffff;
+}
+
+.hj-card.is-active .hj-card__hex svg,
+.hj-card:hover .hj-card__hex svg {
+  color: #ffffff;
+  filter: drop-shadow(0 2px 6px rgba(4, 15, 36, 0.42));
+}
+
+.hj-foot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-top: 1.1rem;
+}
+
+.hj-foot__tag {
+  margin: 0;
+  font-family: var(--ti-display);
+  font-size: 1rem;
+  font-weight: 700;
+  color: #D6DCE8;
+}
+
+/* Static / Mobile Scroll Fallback */
+.hj-journey.is-static .hj-pin {
+  min-height: 0;
+  padding: var(--ti-section-y, 4rem) 0 !important;
+}
+
+.hj-journey.is-static .hj-viewport {
+  overflow-x: auto;
+  overflow-y: hidden;
+  -webkit-overflow-scrolling: touch;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: thin;
+}
+
+.hj-journey.is-static .hj-card {
+  scroll-snap-align: center;
+  opacity: 1;
+}
+
+.hj-journey.is-static .hj-zigzag__base {
+  animation: none;
+}
+
+@media (max-width: 1023px) {
+  .hj-pin {
+    min-height: 0;
+  }
+
+  .hj-viewport {
+    margin-inline: -0.5rem;
+    padding-inline: 0.5rem;
+  }
+
+  .hj-foot {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+@media (max-width: 639px) {
+  .hj-head__meta {
+    align-items: flex-start;
+  }
+
+  .hj-track {
+    min-height: 390px;
+    gap: 1.5rem;
+  }
+
+  .hj-card {
+    width: min(82vw, 245px);
+  }
+
+  .hj-card.is-up {
+    padding-bottom: 1.75rem;
+  }
+
+  .hj-card.is-down {
+    padding-top: 1.75rem;
+  }
+
+  .hj-card__hex-wrap {
+    width: 66px;
+    height: 72px;
+  }
+
+  .hj-card__hex {
+    width: 58px;
+    height: 64px;
+  }
+
+  .hj-card__title {
+    font-size: 0.93rem;
+  }
+}
+
+@media (max-width: 479px) {
+  .hj-track {
+    min-height: 365px;
+  }
+
+  .hj-card {
+    width: min(86vw, 230px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+  .hj-zigzag__base,
+  .hj-zigzag__tip {
+    animation: none !important;
+  }
+}

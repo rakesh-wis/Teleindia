@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <defs>
+    <linearGradient id="seaBg" x1="0" y1="0" x2="0" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#021933"/>
+      <stop offset="50%" stop-color="#042E5C"/>
+      <stop offset="100%" stop-color="#021326"/>
+    </linearGradient>
+    <linearGradient id="cableBeam" x1="0" y1="0" x2="800" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#44B649"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#seaBg)"/>
+  <!-- Ocean Surface Waves -->
+  <path d="M0 92 Q100 68 200 92 T400 92 T600 92 T800 92 V0 H0 Z" fill="#005AAA" opacity="0.32"/>
+  <path d="M0 108 Q120 86 240 108 T480 108 T720 108 T800 100" stroke="#38BDF8" stroke-width="1.5" opacity="0.45"/>
+  <!-- Bathymetry Contours -->
+  <path d="M0 370 Q160 330 320 365 T640 345 T800 365 V450 H0 Z" fill="#041930"/>
+  <path d="M0 398 Q180 365 360 396 T720 380 T800 392 V450 H0 Z" fill="#020E1D"/>
+  <!-- Submarine Optical Cable Paths -->
+  <path d="M-20 260 C140 245, 230 320, 400 280 C570 240, 660 295, 820 250" stroke="url(#cableBeam)" stroke-width="12" stroke-linecap="round" opacity="0.22"/>
+  <path d="M-20 260 C140 245, 230 320, 400 280 C570 240, 660 295, 820 250" stroke="url(#cableBeam)" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M-20 284 C160 305, 260 220, 420 256 C580 292, 680 228, 820 278" stroke="#38BDF8" stroke-width="2" stroke-dasharray="10 8" opacity="0.75"/>
+  <!-- Optical Repeaters & Landing Nodes -->
+  <rect x="210" y="264" width="66" height="24" rx="12" fill="#072F5B" stroke="#38BDF8" stroke-width="2"/>
+  <circle cx="230" cy="276" r="4" fill="#44B649"/>
+  <circle cx="256" cy="276" r="4" fill="#38BDF8"/>
+  <rect x="515" y="248" width="66" height="24" rx="12" fill="#072F5B" stroke="#44B649" stroke-width="2"/>
+  <circle cx="535" cy="260" r="4" fill="#44B649"/>
+  <circle cx="561" cy="260" r="4" fill="#38BDF8"/>
+  <!-- Continental Landing Stations -->
+  <g>
+    <circle cx="96" cy="258" r="26" fill="#005AAA" opacity="0.35"/>
+    <circle cx="96" cy="258" r="12" fill="#44B649" stroke="#FFFFFF" stroke-width="2.5"/>
+    <path d="M96 246 V160" stroke="#44B649" stroke-width="2" stroke-dasharray="4 4"/>
+    <rect x="52" y="130" width="88" height="28" rx="8" fill="#06274D" stroke="#44B649"/>
+    <circle cx="70" cy="144" r="4" fill="#44B649"/>
+    <rect x="82" y="140" width="44" height="8" rx="4" fill="#FFFFFF" opacity="0.75"/>
+  </g>
+  <g>
+    <circle cx="704" cy="260" r="26" fill="#38BDF8" opacity="0.28"/>
+    <circle cx="704" cy="260" r="12" fill="#38BDF8" stroke="#FFFFFF" stroke-width="2.5"/>
+    <path d="M704 248 V160" stroke="#38BDF8" stroke-width="2" stroke-dasharray="4 4"/>
+    <rect x="660" y="130" width="88" height="28" rx="8" fill="#06274D" stroke="#38BDF8"/>
+    <circle cx="678" cy="144" r="4" fill="#38BDF8"/>
+    <rect x="690" y="140" width="44" height="8" rx="4" fill="#FFFFFF" opacity="0.75"/>
+  </g>
+  <!-- Wavelength Spectrum Pulses -->
+  <circle cx="398" cy="280" r="18" fill="#44B649" opacity="0.25"/>
+  <circle cx="398" cy="280" r="7" fill="#FFFFFF"/>
+</svg>

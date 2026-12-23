@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 240" width="600" height="240" fill="none">
+  <defs>
+    <linearGradient id="bgDocsDark" x1="0" y1="0" x2="600" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#021124"/>
+      <stop offset="52%" stop-color="#052145"/>
+      <stop offset="100%" stop-color="#004C91"/>
+    </linearGradient>
+    <radialGradient id="glowBlueDocs" cx="0.32" cy="0.45" r="0.48">
+      <stop offset="0%" stop-color="#006CD1" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#006CD1" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowGreenDocs" cx="0.72" cy="0.62" r="0.42">
+      <stop offset="0%" stop-color="#19AC52" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#19AC52" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="docGlass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0F3A70" stop-opacity="0.94"/>
+      <stop offset="100%" stop-color="#061D3E" stop-opacity="0.96"/>
+    </linearGradient>
+    <linearGradient id="docAccent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#006CD1"/>
+      <stop offset="100%" stop-color="#19AC52"/>
+    </linearGradient>
+    <pattern id="gridDocs" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0v24" stroke="#38BDF8" stroke-opacity="0.07" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="600" height="240" fill="url(#bgDocsDark)"/>
+  <rect width="600" height="240" fill="url(#gridDocs)"/>
+  <rect width="600" height="240" fill="url(#glowBlueDocs)"/>
+  <rect width="600" height="240" fill="url(#glowGreenDocs)"/>
+
+  <!-- Background Layered Sheet -->
+  <rect x="216" y="28" width="184" height="176" rx="14" transform="rotate(5 308 116)" fill="#072448" stroke="#38BDF8" stroke-opacity="0.24" stroke-width="1.3"/>
+
+  <!-- Primary Technical Datasheet / Brochure -->
+  <g transform="translate(178, 34)">
+    <rect x="0" y="0" width="186" height="174" rx="14" fill="url(#docGlass)" stroke="#38BDF8" stroke-opacity="0.42" stroke-width="1.5"/>
+    <rect x="18" y="18" width="150" height="12" rx="6" fill="url(#docAccent)"/>
+    <rect x="18" y="40" width="96" height="8" rx="4" fill="#93C5FD" fill-opacity="0.55"/>
+
+    <!-- Mini Telemetry Chart Block -->
+    <rect x="18" y="60" width="150" height="58" rx="8" fill="#041731" stroke="#38BDF8" stroke-opacity="0.26"/>
+    <path d="M28 104 L58 84 L88 94 L120 72 L156 80" stroke="#38BDF8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="58" cy="84" r="3.5" fill="#19AC52"/>
+    <circle cx="120" cy="72" r="3.5" fill="#38BDF8"/>
+
+    <!-- Spec Lines -->
+    <rect x="18" y="130" width="128" height="7" rx="3.5" fill="#CBD5E1" fill-opacity="0.72"/>
+    <rect x="18" y="145" width="94" height="7" rx="3.5" fill="#64748B" fill-opacity="0.8"/>
+  </g>
+
+  <!-- Floating Download Action Badge -->
+  <g transform="translate(322, 96)">
+    <rect x="0" y="0" width="118" height="86" rx="14" fill="#072750" stroke="#19AC52" stroke-opacity="0.62" stroke-width="1.6"/>
+    <circle cx="59" cy="36" r="20" fill="#19AC52" fill-opacity="0.2" stroke="#4ADE80" stroke-width="1.8"/>
+    <path d="M59 27v16M52 37l7 7 7-7" stroke="#4ADE80" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="26" y="65" width="66" height="7" rx="3.5" fill="#E0F2FE" fill-opacity="0.88"/>
+  </g>
+
+  <!-- Accent Orbit Nodes -->
+  <circle cx="136" cy="92" r="5" fill="#38BDF8" fill-opacity="0.7"/>
+  <circle cx="470" cy="64" r="4" fill="#19AC52" fill-opacity="0.8"/>
+  <path d="M136 92 H178 M440 138 H492" stroke="#38BDF8" stroke-opacity="0.3" stroke-dasharray="4 4"/>
+</svg>

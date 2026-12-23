@@ -1,0 +1,276 @@
+/* Industries / Solutions — Advanced Glassmorphism & Animated Approach CTA */
+
+.industries-page {
+  background: transparent;
+}
+
+.ind-hero .hero-grid-overlay {
+  position: absolute;
+  inset: 0;
+  background-image: linear-gradient(rgba(78, 168, 255, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(78, 168, 255, 0.05) 1px, transparent 1px);
+  background-size: 48px 48px;
+  mask-image: linear-gradient(180deg, #000 25%, transparent 90%);
+  pointer-events: none;
+}
+
+.ind-hero-img {
+  transition: transform 1.1s var(--ti-ease);
+}
+
+.ind-hero:hover .ind-hero-img {
+  transform: scale(1.04);
+}
+
+.ind-cap-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.28rem 0.55rem;
+  border-radius: 0.5rem;
+  font-size: 0.68rem;
+  font-weight: 600;
+  color: var(--ti-text-2);
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid var(--ti-glass-border);
+}
+
+/* ---- Modern Glass Our Industry Approach CTA ---- */
+.ind-approach-glass {
+  position: relative;
+  border-radius: 1.5rem;
+  border: 1px solid rgba(186, 214, 250, 0.28);
+  background: rgba(11, 33, 66, 0.68);
+  backdrop-filter: blur(24px) saturate(1.35);
+  -webkit-backdrop-filter: blur(24px) saturate(1.35);
+  box-shadow:
+    0 1px 0 rgba(255, 255, 255, 0.14) inset,
+    0 26px 64px rgba(4, 24, 52, 0.48),
+    0 0 42px rgba(78, 168, 255, 0.14);
+  isolation: isolate;
+}
+
+.ind-approach-glass::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: radial-gradient(
+    460px circle at var(--mx, 50%) var(--my, 35%),
+    rgba(126, 200, 255, 0.16),
+    rgba(68, 182, 73, 0.07) 42%,
+    transparent 70%
+  );
+  opacity: 0;
+  transition: opacity 0.35s ease;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.ind-approach-glass:hover::after,
+.ind-approach-glass.ind-tilt-active::after {
+  opacity: 1;
+}
+
+.ind-approach__bg {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.ind-approach__bg img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.22;
+  transform: scale(1.03);
+  transition: transform 1.2s var(--ti-ease);
+}
+
+.ind-approach-glass:hover .ind-approach__bg img {
+  transform: scale(1.08);
+}
+
+.ind-approach__scrim {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    115deg,
+    rgba(7, 24, 50, 0.94) 0%,
+    rgba(14, 46, 90, 0.84) 55%,
+    rgba(12, 54, 72, 0.78) 100%
+  );
+}
+
+.ind-approach__orb {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(55px);
+  animation: indOrbFloat 11s ease-in-out infinite;
+}
+
+.ind-approach__orb--a {
+  width: 22rem;
+  height: 22rem;
+  top: -6rem;
+  right: 12%;
+  background: radial-gradient(circle, rgba(78, 168, 255, 0.36), transparent 68%);
+}
+
+.ind-approach__orb--b {
+  width: 18rem;
+  height: 18rem;
+  bottom: -5rem;
+  left: -3rem;
+  background: radial-gradient(circle, rgba(68, 182, 73, 0.28), transparent 68%);
+  animation-delay: -5s;
+}
+
+.ind-approach__scan {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 45%;
+  left: -60%;
+  background: linear-gradient(105deg, transparent 15%, rgba(255, 255, 255, 0.08) 50%, transparent 85%);
+  transform: skewX(-18deg);
+  animation: indSweep 7.5s ease-in-out infinite;
+}
+
+.ind-approach__nodes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+}
+
+.ind-node-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.42rem 0.82rem;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #E2EEFF;
+  background: rgba(255, 255, 255, 0.07);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(186, 214, 250, 0.22);
+  transition: transform 0.25s var(--ti-ease), border-color 0.25s ease, background 0.25s ease, box-shadow 0.25s ease;
+}
+
+.ind-node-pill__dot {
+  width: 0.45rem;
+  height: 0.45rem;
+  border-radius: 50%;
+  background: #4EA8FF;
+  box-shadow: 0 0 8px rgba(78, 168, 255, 0.75);
+  transition: background 0.25s ease, transform 0.25s ease;
+}
+
+.ind-node-pill:hover,
+.ind-node-pill.is-lit {
+  transform: translateY(-2px);
+  color: #FFFFFF;
+  background: linear-gradient(135deg, rgba(0, 90, 170, 0.42), rgba(68, 182, 73, 0.24));
+  border-color: rgba(78, 168, 255, 0.55);
+  box-shadow: 0 10px 20px -10px rgba(0, 90, 170, 0.65);
+}
+
+.ind-node-pill:hover .ind-node-pill__dot,
+.ind-node-pill.is-lit .ind-node-pill__dot {
+  background: #44B649;
+  transform: scale(1.25);
+  box-shadow: 0 0 10px rgba(68, 182, 73, 0.9);
+}
+
+.ind-approach__card {
+  position: relative;
+  border-radius: 1.25rem;
+  background: linear-gradient(155deg, rgba(255, 255, 255, 0.14), rgba(255, 255, 255, 0.04) 55%, rgba(68, 182, 73, 0.08));
+  backdrop-filter: blur(20px) saturate(1.3);
+  -webkit-backdrop-filter: blur(20px) saturate(1.3);
+  border: 1px solid rgba(186, 214, 250, 0.28);
+  box-shadow: 0 1px 0 rgba(255, 255, 255, 0.16) inset, 0 20px 44px rgba(4, 24, 52, 0.42);
+  transition: transform 0.35s var(--ti-ease), border-color 0.35s ease, box-shadow 0.35s ease;
+}
+
+.ind-approach__card:hover {
+  transform: perspective(900px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)) translateY(-4px);
+  border-color: rgba(78, 168, 255, 0.55);
+}
+
+.ind-approach__emblem {
+  position: relative;
+  width: 6.25rem;
+  height: 6.25rem;
+  display: grid;
+  place-items: center;
+}
+
+.ind-approach__ring {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  border: 1.5px dashed rgba(126, 200, 255, 0.48);
+  animation: indSpinSlow 18s linear infinite;
+}
+
+.ind-approach__ring--inner {
+  inset: 0.55rem;
+  border-style: solid;
+  border-color: rgba(68, 182, 73, 0.45) transparent rgba(78, 168, 255, 0.55) transparent;
+  animation-direction: reverse;
+  animation-duration: 11s;
+}
+
+.ind-approach__core {
+  position: relative;
+  width: 3.75rem;
+  height: 3.75rem;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  color: #fff;
+  background: linear-gradient(135deg, #005AAA 0%, #4EA8FF 55%, #44B649 100%);
+  box-shadow: 0 0 28px rgba(78, 168, 255, 0.42), inset 0 1px 0 rgba(255, 255, 255, 0.3);
+}
+
+.ind-cta-btn {
+  min-height: 3.1rem;
+  width: 100%;
+  padding-inline: 1.5rem;
+  text-align: center;
+}
+
+@keyframes indOrbFloat {
+  0%, 100% { transform: translate(0, 0) scale(1); }
+  50% { transform: translate(-14px, 12px) scale(1.06); }
+}
+
+@keyframes indSweep {
+  0%, 100% { left: -65%; opacity: 0; }
+  45% { opacity: 1; }
+  65% { left: 125%; opacity: 0; }
+}
+
+@keyframes indSpinSlow {
+  to { transform: rotate(360deg); }
+}
+
+@media (hover: none) {
+  .ind-approach__card:hover {
+    transform: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ind-approach__orb,
+  .ind-approach__scan,
+  .ind-approach__ring,
+  .ind-approach__bg img {
+    animation: none !important;
+    transition: none !important;
+  }
+}

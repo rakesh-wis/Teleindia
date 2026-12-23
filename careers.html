@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Careers | Teleindia Networks Private Limited</title>
+  <meta name="description"
+    content="Build Your Future with Teleindia. Explore career opportunities with us and apply online." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Poppins:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="assets/css/common.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="assets/css/theme.css" />
+  <link rel="stylesheet" href="assets/css/animation.css" />
+  <link rel="stylesheet" href="assets/css/pages/careers.css" />
+</head>
+
+<body class="careers-page antialiased">
+
+  <div id="site-header"></div>
+
+  <main>
+    <!-- Hero -->
+    <section class="page-hero car-hero relative overflow-hidden" aria-label="Careers hero">
+      <div class="ti-aurora-layer" aria-hidden="true">
+        <div class="ti-aurora-wave ti-aurora-wave--blue"></div>
+        <div class="ti-aurora-wave ti-aurora-wave--green"></div>
+        <div class="ti-light-streak"></div>
+      </div>
+      <div class="car-hero-grid" aria-hidden="true"></div>
+
+      <div
+        class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+        <div class="lg:col-span-7 space-y-5" data-reveal="up">
+          <nav class="flex items-center gap-2 text-xs font-mono-tech uppercase tracking-widest text-ti-muted"
+            aria-label="Breadcrumb">
+            <a href="index.html" class="hover:text-ti-accent transition-colors">Home</a>
+            <span aria-hidden="true">/</span>
+            <span class="text-ti-highlight">Careers</span>
+          </nav>
+          <h1 class="ti-page-title">
+            Build Your Future <span class="ti-gradient-text">with Teleindia</span>
+          </h1>
+          <div class="space-y-3 text-sm sm:text-base text-slate-200 max-w-2xl leading-relaxed">
+            <p>At Teleindia, we believe our people are the driving force behind our success. We welcome talented,
+              motivated individuals who are ready to learn, share their expertise and contribute to innovative
+              telecommunications and network solutions.</p>
+            <p>Explore career opportunities with us and take the next step in your professional journey.</p>
+          </div>
+          <div class="pt-2 flex flex-wrap gap-3">
+            <a href="#openings" class="btn-primary btn-magnetic"><span>Current Openings</span></a>
+            <a href="#careers-apply-section" class="btn-outline-light">Apply Online</a>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5" data-reveal="right" data-delay="90">
+          <div class="car-hero-visual-wrap relative">
+            <div class="car-hero-glow" aria-hidden="true"></div>
+            <div class="car-hero-frame car-anim-card relative z-10">
+              <img src="assets/images/events-summit-bright.jpg" alt="Teleindia Team Collaboration"
+                class="car-hero-img w-full h-full object-cover object-center" loading="eager" />
+              <div class="ti-card-media-overlay opacity-25"></div>
+              <span class="car-hero-orbit" aria-hidden="true"></span>
+              <span class="car-hero-scan" aria-hidden="true"></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Current Openings -->
+    <section id="openings" class="section-pad border-t border-white/10">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-4" data-reveal="up">
+          <div class="max-w-2xl space-y-2.5">
+            <h2 class="ti-section-title">Current Openings</h2>
+            <p class="text-sm sm:text-base text-ti-muted leading-relaxed">
+              Find a role that matches your skills and experience. Explore our current openings and apply online.
+            </p>
+          </div>
+          <span id="careers-jobs-count"
+            class="px-4 py-1.5 rounded-full bg-ti-accent/15 border border-ti-accent/25 text-ti-accent font-mono-tech text-xs font-bold shrink-0"></span>
+        </div>
+
+        <!-- Search, Location & Department Filter Toolbar -->
+        <div class="car-toolbar p-5 sm:p-6 space-y-4" data-reveal="up">
+          <div class="grid grid-cols-1 md:grid-cols-12 gap-3">
+            <div class="md:col-span-8">
+              <input type="search" id="careers-search-input" placeholder="Search role or department..."
+                class="ti-input" />
+            </div>
+            <div class="md:col-span-4">
+              <select id="careers-location-filter" class="ti-select">
+                <option value="All">All Locations</option>
+                <option value="Bengaluru">Bengaluru, Karnataka (HQ)</option>
+                <option value="Chennai">Chennai</option>
+                <option value="Delhi-NCR">Delhi-NCR</option>
+                <option value="Pune">Pune</option>
+                <option value="Singapore">Singapore</option>
+                <option value="Sharjah">Sharjah, UAE</option>
+              </select>
+            </div>
+          </div>
+          <div id="careers-dept-bar" class="pt-3 border-t border-white/10 flex flex-wrap gap-2"></div>
+        </div>
+
+        <div id="careers-jobs-list" class="space-y-5"></div>
+        <div id="careers-pagination" class="mt-8"></div>
+      </div>
+    </section>
+
+    <!-- Apply Online -->
+    <section id="careers-apply-section" class="section-pad pb-10 lg:pb-16 scroll-mt-24">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+        <!-- Left Background Image Overlay Glass Card -->
+        <div class="lg:col-span-5" data-reveal="left">
+          <div class="car-info-overlay car-anim-card h-full">
+            <img src="assets/images/hero-telecom-noc.jpg" alt="" aria-hidden="true" class="car-info-overlay__bg"
+              loading="lazy" />
+            <div class="car-info-overlay__scrim" aria-hidden="true"></div>
+            <span class="car-hero-scan" aria-hidden="true"></span>
+
+            <div class="car-info-overlay__body">
+              <div class="car-emblem" aria-hidden="true">
+                <span class="car-emblem__ring car-emblem__ring--1"></span>
+                <span class="car-emblem__ring car-emblem__ring--2"></span>
+                <span class="car-emblem__core">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round"
+                      d="M21 13.255A23.9 23.9 0 0112 15c-3.18 0-6.23-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                  </svg>
+                </span>
+              </div>
+
+              <div class="space-y-3">
+                <h2 class="ti-section-title">Build Your Future with Teleindia</h2>
+                <p class="text-sm sm:text-base text-slate-100 leading-relaxed">
+                  Explore career opportunities with us and take the next step in your professional journey.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Application Form Card -->
+        <div class="lg:col-span-7" data-reveal="right">
+          <div class="car-form-panel car-anim-card p-7 sm:p-9 h-full">
+            <div class="mb-6 space-y-1.5">
+              <h3 class="font-display text-xl sm:text-2xl font-bold text-white">Apply Online</h3>
+              <p class="text-sm text-ti-muted">Find a role that matches your skills and experience. Explore our current
+                openings and apply online.</p>
+            </div>
+
+            <div id="careers-form-success" class="hidden mb-6 p-5 rounded-2xl"></div>
+
+            <form id="careers-application-form" class="space-y-5">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                <div>
+                  <label for="car-name" class="ti-label">Full Name *</label>
+                  <input id="car-name" type="text" required placeholder="Full Name" class="ti-input"
+                    autocomplete="name" />
+                </div>
+                <div>
+                  <label for="car-email" class="ti-label">Email Address *</label>
+                  <input id="car-email" type="email" required placeholder="Email Address" class="ti-input"
+                    autocomplete="email" />
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                <div>
+                  <label for="car-phone" class="ti-label">Contact Number *</label>
+                  <input id="car-phone" type="tel" required placeholder="Contact Number" class="ti-input"
+                    autocomplete="tel" />
+                </div>
+                <div>
+                  <label for="car-city" class="ti-label">City &amp; Country *</label>
+                  <input id="car-city" type="text" required placeholder="City &amp; Country" class="ti-input" />
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                <div>
+                  <label for="car-role" class="ti-label">Role *</label>
+                  <select id="car-role" required class="ti-select"></select>
+                </div>
+                <div>
+                  <label for="car-location" class="ti-label">Preferred Location *</label>
+                  <select id="car-location" required class="ti-select">
+                    <option value="Bengaluru, Karnataka (HQ)">Bengaluru, Karnataka (HQ)</option>
+                    <option value="Delhi-NCR">Delhi-NCR</option>
+                    <option value="Chennai">Chennai</option>
+                    <option value="Pune">Pune</option>
+                    <option value="Singapore">Singapore</option>
+                    <option value="Sharjah, UAE">Sharjah, UAE</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                <div>
+                  <label for="car-exp" class="ti-label">Experience *</label>
+                  <select id="car-exp" required class="ti-select">
+                    <option value="0 - 2 Years">0 - 2 Years</option>
+                    <option value="2 - 5 Years">2 - 5 Years</option>
+                    <option value="5 - 8 Years" selected>5 - 8 Years</option>
+                    <option value="8 - 12 Years">8 - 12 Years</option>
+                    <option value="12+ Years">12+ Years</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="car-linkedin" class="ti-label">LinkedIn Profile</label>
+                  <input id="car-linkedin" type="url" placeholder="https://linkedin.com/in/..." class="ti-input" />
+                </div>
+              </div>
+
+              <div>
+                <label class="ti-label">Upload CV / Resume</label>
+                <div id="resume-dropzone" class="resume-dropzone p-5 text-center" tabindex="0" role="button"
+                  aria-label="Upload CV or Resume">
+                  <input id="car-resume" type="file" accept=".pdf,.doc,.docx" class="hidden" />
+                  <div
+                    class="w-10 h-10 mx-auto rounded-xl bg-white/10 border border-white/15 text-ti-accent flex items-center justify-center mb-2">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round"
+                        d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4M17 8l-5-5-5 5M12 3v12" />
+                    </svg>
+                  </div>
+                  <p id="resume-file-label" class="text-sm text-ti-muted">
+                    <strong class="text-ti-accent">Click to upload CV / Resume</strong>
+                    <span class="block text-xs text-ti-muted/80 mt-0.5">PDF, DOC, DOCX</span>
+                  </p>
+                </div>
+              </div>
+
+              <div>
+                <label for="car-skills" class="ti-label">Skills &amp; Experience *</label>
+                <textarea id="car-skills" rows="3" required placeholder="Skills &amp; Experience"
+                  class="ti-textarea"></textarea>
+              </div>
+
+              <button type="submit" class="btn-primary btn-magnetic w-full sm:w-auto">
+                <span>Apply Online</span>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js" defer></script>
+  <script src="assets/js/site-data.js"></script>
+  <script src="assets/js/animation.js" defer></script>
+  <script src="assets/js/animations.js" defer></script>
+  <script src="assets/js/common.js" defer></script>
+  <script src="assets/js/pages/careers.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+</body>
+
+</html>

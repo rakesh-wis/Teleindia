@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" fill="none">
+  <defs>
+    <linearGradient id="bgSupport" x1="0" y1="0" x2="640" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#021124"/>
+      <stop offset="55%" stop-color="#052349"/>
+      <stop offset="100%" stop-color="#004C91"/>
+    </linearGradient>
+    <radialGradient id="glowCenter" cx="0.48" cy="0.52" r="0.48">
+      <stop offset="0%" stop-color="#0E7AE6" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#0E7AE6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowGreen" cx="0.78" cy="0.32" r="0.38">
+      <stop offset="0%" stop-color="#44B649" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#44B649" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="skinGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F6C8AD"/>
+      <stop offset="100%" stop-color="#E3A483"/>
+    </linearGradient>
+    <linearGradient id="hairGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#0B1324"/>
+    </linearGradient>
+    <linearGradient id="blazerGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0D3B74"/>
+      <stop offset="100%" stop-color="#062044"/>
+    </linearGradient>
+    <linearGradient id="headsetGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#0284C7"/>
+    </linearGradient>
+    <pattern id="supGrid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0v28" stroke="#38BDF8" stroke-opacity="0.065" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Background Atmosphere -->
+  <rect width="640" height="400" fill="url(#bgSupport)"/>
+  <rect width="640" height="400" fill="url(#supGrid)"/>
+  <rect width="640" height="400" fill="url(#glowCenter)"/>
+  <rect width="640" height="400" fill="url(#glowGreen)"/>
+
+  <!-- Background Network Arcs & Call Orbit Rings -->
+  <circle cx="290" cy="205" r="165" stroke="#38BDF8" stroke-opacity="0.14" stroke-width="1.4" stroke-dasharray="6 6"/>
+  <circle cx="290" cy="205" r="126" stroke="#44B649" stroke-opacity="0.22" stroke-width="1.6"/>
+  <path d="M40 310 C150 260, 440 340, 600 130" stroke="#38BDF8" stroke-opacity="0.2" stroke-width="1.8"/>
+
+  <!-- Left Acoustic Call Signal Bars -->
+  <g transform="translate(68, 152)">
+    <rect x="0" y="26" width="8" height="36" rx="4" fill="#38BDF8" fill-opacity="0.55"/>
+    <rect x="16" y="10" width="8" height="68" rx="4" fill="#38BDF8" fill-opacity="0.8"/>
+    <rect x="32" y="0" width="8" height="88" rx="4" fill="#44B649" fill-opacity="0.9"/>
+    <rect x="48" y="18" width="8" height="52" rx="4" fill="#38BDF8" fill-opacity="0.72"/>
+  </g>
+
+  <!-- Central Glass Studio Card Frame behind Portrait -->
+  <circle cx="290" cy="212" r="108" fill="#07274E" fill-opacity="0.85" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1.8"/>
+
+  <!-- Portrait: Corporate Support Specialist with Headset & Microphone -->
+  <g transform="translate(290, 212)">
+    <!-- Clipping circle for clean bust crop -->
+    <clipPath id="avatarClip">
+      <circle cx="0" cy="0" r="105"/>
+    </clipPath>
+    <g clip-path="url(#avatarClip)">
+      <!-- Back Hair -->
+      <path d="M-52 -24 C-56 -72, -30 -94, 0 -94 C30 -94, 56 -72, 52 -24 C56 12, 48 48, 38 66 L-38 66 C-48 48, -56 12, -52 -24 Z" fill="url(#hairGrad)"/>
+
+      <!-- Shoulders & Corporate Navy Blazer -->
+      <path d="M-92 112 C-86 64, -52 46, -24 42 L24 42 C52 46, 86 64, 92 112 Z" fill="url(#blazerGrad)" stroke="#38BDF8" stroke-opacity="0.28" stroke-width="1.2"/>
+      <!-- Crisp White Inner Blouse V-Neck -->
+      <path d="M-24 42 L0 94 L24 42 L14 40 L0 64 L-14 40 Z" fill="#F8FAFC"/>
+      <!-- Blazer Lapels -->
+      <path d="M-24 42 L-34 74 L-8 98 L0 94 Z" fill="#0A3060"/>
+      <path d="M24 42 L34 74 L8 98 L0 94 Z" fill="#0A3060"/>
+
+      <!-- Neck -->
+      <path d="M-13 18 L-13 46 C-8 54, 8 54, 13 46 L13 18 Z" fill="url(#skinGrad)"/>
+      <path d="M-13 24 Q0 34 13 24 L13 18 L-13 18 Z" fill="#C98867" fill-opacity="0.35"/>
+
+      <!-- Face -->
+      <path d="M-34 -32 C-34 -64, 34 -64, 34 -32 C34 4, 22 28, 0 31 C-22 28, -34 4, -34 -32 Z" fill="url(#skinGrad)"/>
+
+      <!-- Soft Smile, Eyes & Brows -->
+      <path d="M-19 -28 Q-12 -32 -5 -28" stroke="#1E293B" stroke-width="2.2" stroke-linecap="round"/>
+      <path d="M5 -28 Q12 -32 19 -28" stroke="#1E293B" stroke-width="2.2" stroke-linecap="round"/>
+      <ellipse cx="-12" cy="-19" rx="3.4" ry="3.8" fill="#0F172A"/>
+      <ellipse cx="12" cy="-19" rx="3.4" ry="3.8" fill="#0F172A"/>
+      <circle cx="-11" cy="-20.2" r="1.1" fill="#FFFFFF"/>
+      <circle cx="13" cy="-20.2" r="1.1" fill="#FFFFFF"/>
+      <path d="M-3 -10 Q0 -4 3 -8" stroke="#C98867" stroke-width="1.8" stroke-linecap="round"/>
+      <path d="M-10 8 Q0 17 10 8" stroke="#9F4E3C" stroke-width="2.4" stroke-linecap="round"/>
+      <path d="M-6 10 Q0 14 6 10" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round"/>
+
+      <!-- Front Swept Hair Bangs -->
+      <path d="M-38 -36 C-34 -72, 2 -80, 22 -72 C36 -66, 42 -48, 38 -30 C34 -46, 18 -56, 2 -54 C-16 -52, -30 -44, -38 -36 Z" fill="url(#hairGrad)"/>
+
+      <!-- Sleek Corporate Support Headset Arch -->
+      <path d="M-40 -18 C-44 -74, 44 -74, 40 -18" stroke="#0F172A" stroke-width="6.5" stroke-linecap="round"/>
+      <path d="M-40 -18 C-44 -74, 44 -74, 40 -18" stroke="url(#headsetGrad)" stroke-width="2.6" stroke-linecap="round"/>
+
+      <!-- Left & Right Earpieces -->
+      <rect x="-47" y="-26" width="13" height="26" rx="6.5" fill="#0F172A" stroke="#38BDF8" stroke-width="1.8"/>
+      <rect x="34" y="-26" width="13" height="26" rx="6.5" fill="#0F172A" stroke="#38BDF8" stroke-width="1.8"/>
+      <!-- Active Emerald Call LED on Headset -->
+      <circle cx="-40.5" cy="-13" r="3" fill="#44B649"/>
+
+      <!-- Sleek Boom Microphone Arm -->
+      <path d="M-40 -4 C-38 14, -22 18, -6 15" stroke="#0F172A" stroke-width="3.2" stroke-linecap="round"/>
+      <path d="M-40 -4 C-38 14, -22 18, -6 15" stroke="#38BDF8" stroke-width="1.2" stroke-linecap="round"/>
+      <ellipse cx="-5" cy="15" rx="4.5" ry="2.8" fill="#44B649" stroke="#FFFFFF" stroke-width="1"/>
+    </g>
+  </g>
+
+  <!-- Right Call Telemetry & Live Support Glass Widgets -->
+  <g transform="translate(432, 102)">
+    <!-- Top Live Phone Ring Card -->
+    <rect x="0" y="0" width="144" height="72" rx="14" fill="#072750" fill-opacity="0.9" stroke="#44B649" stroke-opacity="0.65" stroke-width="1.5"/>
+    <circle cx="32" cy="36" r="16" fill="#44B649" fill-opacity="0.22" stroke="#44B649" stroke-width="1.6"/>
+    <path d="M27 29.5c0-.6.5-1 1.1-1h2.4c.5 0 .9.3 1 .8l.6 2.6c.1.4-.1.9-.5 1.1l-1.4.8a9 9 0 004 4l.8-1.4c.2-.4.7-.6 1.1-.5l2.6.6c.5.1.8.5.8 1v2.4c0 .6-.4 1.1-1 1.1C31.8 42.2 27 37.2 27 29.5z" fill="#44B649"/>
+    <rect x="58" y="24" width="66" height="8" rx="4" fill="#E0F2FE"/>
+    <rect x="58" y="40" width="44" height="6" rx="3" fill="#44B649" fill-opacity="0.85"/>
+
+    <!-- Bottom Signal & Headset Connection Card -->
+    <rect x="-12" y="108" width="156" height="80" rx="14" fill="#062144" fill-opacity="0.92" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1.4"/>
+    <circle cx="20" cy="134" r="7" fill="#38BDF8"/>
+    <rect x="36" y="130" width="84" height="8" rx="4" fill="#CBD5E1" fill-opacity="0.85"/>
+    <path d="M16 168 L40 156 L66 164 L96 148 L128 156" stroke="#44B649" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="96" cy="148" r="3.5" fill="#FFFFFF" stroke="#44B649" stroke-width="1.5"/>
+  </g>
+
+  <!-- Floating Connection Pulse Nodes -->
+  <circle cx="176" cy="112" r="4.5" fill="#44B649" stroke="#FFFFFF" stroke-width="1.5"/>
+  <circle cx="406" cy="306" r="4.5" fill="#38BDF8" stroke="#FFFFFF" stroke-width="1.5"/>
+</svg>

@@ -1,0 +1,255 @@
+/* ==========================================================================
+   Product & Services Listing — Advanced Glassmorphism & Interactive Motion
+   ========================================================================== */
+
+.services-page {
+  background: transparent;
+}
+
+.svc-hero .hero-grid-overlay {
+  position: absolute;
+  inset: 0;
+  background-image: linear-gradient(rgba(78, 168, 255, 0.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(78, 168, 255, 0.06) 1px, transparent 1px);
+  background-size: 48px 48px;
+  mask-image: linear-gradient(180deg, #000 25%, transparent 90%);
+  pointer-events: none;
+}
+
+.svc-hero-frame {
+  position: relative;
+  border-radius: 1.45rem;
+  overflow: hidden;
+  aspect-ratio: 16 / 11;
+  max-height: 24rem;
+  border: 1px solid rgba(186, 214, 250, 0.28);
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.14), rgba(255, 255, 255, 0.04));
+  box-shadow: 0 24px 60px rgba(4, 30, 58, 0.44), 0 0 38px rgba(78, 168, 255, 0.14);
+}
+
+.svc-hero-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.9s var(--ti-ease);
+}
+
+.svc-hero-frame:hover .svc-hero-img {
+  transform: scale(1.06);
+}
+
+.svc-hero-orbit {
+  position: absolute;
+  width: 14rem;
+  height: 14rem;
+  right: -3.5rem;
+  bottom: -3.5rem;
+  border-radius: 50%;
+  border: 1.5px dashed rgba(126, 200, 255, 0.45);
+  box-shadow: 0 0 28px rgba(78, 168, 255, 0.25);
+  pointer-events: none;
+  animation: svcSpinSlow 18s linear infinite;
+}
+
+.svc-hero-scan {
+  position: absolute;
+  inset: -40% 0;
+  background: linear-gradient(180deg, transparent 0%, rgba(78, 168, 255, 0.15) 48%, rgba(68, 182, 73, 0.12) 52%, transparent 100%);
+  pointer-events: none;
+  animation: svcScanSweep 6.5s ease-in-out infinite;
+}
+
+@keyframes svcSpinSlow {
+  to { transform: rotate(360deg); }
+}
+
+@keyframes svcScanSweep {
+  0%, 100% { transform: translateY(-28%); opacity: 0.35; }
+  50% { transform: translateY(28%); opacity: 0.78; }
+}
+
+/* Filter Toolbar & Lifecycle Glass Containers */
+.svc-toolbar,
+.svc-lifecycle-panel,
+.svc-glass-card,
+.svc-stage-tile {
+  position: relative;
+  background: linear-gradient(155deg, rgba(255, 255, 255, 0.13), rgba(255, 255, 255, 0.03) 48%, rgba(78, 168, 255, 0.05));
+  backdrop-filter: blur(22px) saturate(1.35);
+  -webkit-backdrop-filter: blur(22px) saturate(1.35);
+  border: 1px solid rgba(186, 214, 250, 0.24);
+  border-radius: 1.25rem;
+  box-shadow: 0 1px 0 rgba(255, 255, 255, 0.12) inset, 0 18px 42px rgba(4, 30, 58, 0.28);
+  overflow: hidden;
+  min-width: 0;
+}
+
+.svc-glass-card,
+.svc-stage-tile {
+  transform-style: preserve-3d;
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.35s ease, box-shadow 0.4s ease;
+}
+
+.svc-glass-card::before,
+.svc-stage-tile::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: radial-gradient(
+    420px circle at var(--mx, 50%) var(--my, 20%),
+    rgba(126, 200, 255, 0.2),
+    rgba(68, 182, 73, 0.08) 42%,
+    transparent 72%
+  );
+  opacity: 0;
+  transition: opacity 0.35s ease;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.svc-glass-card::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, #4EA8FF, #44B649);
+  pointer-events: none;
+  z-index: 4;
+}
+
+.svc-glass-card--green::after {
+  background: linear-gradient(90deg, #44B649, #4EA8FF);
+}
+
+.svc-glass-card > *,
+.svc-stage-tile > * {
+  position: relative;
+  z-index: 2;
+}
+
+.svc-glass-card:hover,
+.svc-stage-tile:hover {
+  transform: perspective(960px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)) translateY(-6px);
+  border-color: rgba(78, 168, 255, 0.55);
+  box-shadow: 0 1px 0 rgba(255, 255, 255, 0.18) inset, 0 26px 54px rgba(4, 30, 58, 0.42), 0 0 36px rgba(78, 168, 255, 0.16);
+}
+
+.svc-glass-card:hover::before,
+.svc-stage-tile:hover::before,
+.svc-tilt-active::before {
+  opacity: 1;
+}
+
+.svc-stage-tile {
+  padding: 1.25rem 1.3rem;
+  border-radius: 1rem;
+  display: block;
+}
+
+.svc-stage-tile__dot {
+  display: inline-block;
+  width: 2rem;
+  height: 4px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #4EA8FF, #44B649);
+  margin-bottom: 0.7rem;
+  transition: width 0.35s var(--ti-ease);
+}
+
+.svc-stage-tile:hover .svc-stage-tile__dot {
+  width: 3rem;
+}
+
+.service-filter-btn {
+  padding: 0.48rem 1rem;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--ti-text-2);
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(186, 214, 250, 0.2);
+  transition: border-color 0.25s ease, color 0.25s ease, background 0.25s ease, box-shadow 0.25s ease;
+}
+
+.service-filter-btn:hover {
+  border-color: rgba(78, 168, 255, 0.48);
+  color: #fff;
+}
+
+.service-filter-btn.active {
+  background: linear-gradient(90deg, #005AAA 0%, #1976D2 52%, #44B649 100%);
+  border-color: transparent;
+  color: #FFFFFF;
+  box-shadow: 0 8px 20px -6px rgba(0, 90, 170, 0.55);
+}
+
+.svc-cap-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.32rem 0.65rem;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: var(--ti-text-2);
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(186, 214, 250, 0.2);
+}
+
+.svc-flow-pill {
+  padding: 0.24rem 0.6rem;
+  border-radius: 0.45rem;
+  background: rgba(78, 168, 255, 0.09);
+  border: 1px solid rgba(186, 214, 250, 0.16);
+  color: #e2eeff;
+  font-size: 0.74rem;
+  font-weight: 600;
+}
+
+@media (max-width: 767px) {
+  .service-filter-btn {
+    padding: 0.42rem 0.85rem;
+    font-size: 0.75rem;
+    white-space: nowrap;
+  }
+
+  #services-filter-bar,
+  .services-filter-bar {
+    display: flex;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    gap: 0.5rem;
+    padding-bottom: 0.35rem;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  #services-filter-bar::-webkit-scrollbar {
+    display: none;
+  }
+
+  .svc-hero-frame {
+    aspect-ratio: 16 / 10;
+    max-height: 18rem;
+  }
+}
+
+@media (hover: none) {
+  .svc-glass-card:hover,
+  .svc-stage-tile:hover {
+    transform: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .svc-hero-orbit,
+  .svc-hero-scan,
+  .svc-hero-img {
+    animation: none !important;
+    transition: none !important;
+  }
+}

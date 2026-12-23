@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <defs>
+    <linearGradient id="whBg" x1="0" y1="0" x2="800" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#041A33"/>
+      <stop offset="100%" stop-color="#083B73"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#whBg)"/>
+  <!-- Warehouse Storage Bays -->
+  <g stroke="#29649E" stroke-width="2">
+    <rect x="80" y="76" width="180" height="240" rx="10" fill="#062346"/>
+    <path d="M80 156 H260 M80 236 H260"/>
+    <rect x="98" y="96" width="64" height="44" rx="6" fill="#0E7AE6" opacity="0.75"/>
+    <rect x="176" y="106" width="66" height="34" rx="6" fill="#44B649" opacity="0.8"/>
+    <rect x="98" y="176" width="144" height="44" rx="6" fill="#0A417A"/>
+    <rect x="98" y="256" width="66" height="44" rx="6" fill="#44B649" opacity="0.65"/>
+    <rect x="178" y="256" width="64" height="44" rx="6" fill="#0E7AE6" opacity="0.65"/>
+
+    <rect x="310" y="76" width="180" height="240" rx="10" fill="#062346"/>
+    <path d="M310 156 H490 M310 236 H490"/>
+    <rect x="328" y="96" width="144" height="44" rx="6" fill="#0A417A"/>
+    <rect x="328" y="176" width="68" height="44" rx="6" fill="#44B649" opacity="0.85"/>
+    <rect x="408" y="176" width="64" height="44" rx="6" fill="#0E7AE6" opacity="0.75"/>
+    <rect x="328" y="256" width="144" height="44" rx="6" fill="#0A417A"/>
+  </g>
+  <!-- Logistics Dispatch Flow Card -->
+  <rect x="536" y="102" width="194" height="214" rx="16" fill="#041933" stroke="#44B649" stroke-width="2"/>
+  <circle cx="633" cy="166" r="34" fill="#44B649" opacity="0.18" stroke="#44B649" stroke-width="2"/>
+  <path d="M618 166 L629 177 L650 154" stroke="#44B649" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="564" y="222" width="138" height="10" rx="5" fill="#FFFFFF" opacity="0.8"/>
+  <rect x="582" y="244" width="102" height="8" rx="4" fill="#38BDF8" opacity="0.7"/>
+  <rect x="564" y="270" width="138" height="22" rx="11" fill="#005AAA"/>
+  <!-- Flow Track -->
+  <path d="M80 374 H730" stroke="#38BDF8" stroke-width="3" stroke-dasharray="10 8"/>
+  <circle cx="170" cy="374" r="8" fill="#44B649"/>
+  <circle cx="400" cy="374" r="8" fill="#38BDF8"/>
+  <circle cx="633" cy="374" r="8" fill="#44B649"/>
+</svg>

@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 240" width="600" height="240" fill="none">
+  <defs>
+    <linearGradient id="bgNewsDark" x1="0" y1="0" x2="600" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#021124"/>
+      <stop offset="55%" stop-color="#052145"/>
+      <stop offset="100%" stop-color="#004C91"/>
+    </linearGradient>
+    <radialGradient id="glowCyanNews" cx="0.72" cy="0.48" r="0.48">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowGreenNews" cx="0.22" cy="0.75" r="0.42">
+      <stop offset="0%" stop-color="#19AC52" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#19AC52" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cardGlassNews" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0D3466" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#051B3A" stop-opacity="0.96"/>
+    </linearGradient>
+    <linearGradient id="accentBlue" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#006CD1"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+    <pattern id="gridNews" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0v24" stroke="#38BDF8" stroke-opacity="0.07" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="600" height="240" fill="url(#bgNewsDark)"/>
+  <rect width="600" height="240" fill="url(#gridNews)"/>
+  <rect width="600" height="240" fill="url(#glowCyanNews)"/>
+  <rect width="600" height="240" fill="url(#glowGreenNews)"/>
+
+  <!-- Background Fiber Signal Arcs -->
+  <path d="M-20 190 C 120 150, 260 215, 420 118 C 495 72, 560 76, 625 46" stroke="#38BDF8" stroke-opacity="0.24" stroke-width="1.6"/>
+  <path d="M-20 212 C 150 175, 290 232, 460 138 C 520 105, 575 110, 625 84" stroke="#19AC52" stroke-opacity="0.3" stroke-width="1.4" stroke-dasharray="5 5"/>
+
+  <!-- Main Dark Glass Press Card -->
+  <g transform="translate(88, 44)">
+    <rect x="0" y="0" width="268" height="156" rx="14" fill="url(#cardGlassNews)" stroke="#38BDF8" stroke-opacity="0.36" stroke-width="1.4"/>
+    <!-- Header Band -->
+    <rect x="18" y="18" width="232" height="42" rx="9" fill="#072852" stroke="#38BDF8" stroke-opacity="0.24"/>
+    <rect x="28" y="29" width="74" height="20" rx="10" fill="url(#accentBlue)"/>
+    <circle cx="40" cy="39" r="3.5" fill="#FFFFFF"/>
+    <rect x="50" y="36" width="40" height="6" rx="3" fill="#E0F2FE"/>
+    <rect x="116" y="34" width="118" height="10" rx="5" fill="#93C5FD" fill-opacity="0.35"/>
+
+    <!-- News Headline Rows -->
+    <circle cx="28" cy="84" r="4.5" fill="#38BDF8"/>
+    <rect x="42" y="79" width="166" height="9" rx="4.5" fill="#E2E8F0" fill-opacity="0.9"/>
+
+    <circle cx="28" cy="108" r="4.5" fill="#19AC52"/>
+    <rect x="42" y="103" width="194" height="8" rx="4" fill="#94A3B8" fill-opacity="0.72"/>
+
+    <circle cx="28" cy="130" r="4.5" fill="#38BDF8" fill-opacity="0.65"/>
+    <rect x="42" y="126" width="136" height="8" rx="4" fill="#64748B" fill-opacity="0.75"/>
+
+    <!-- Live Tag Pill -->
+    <rect x="192" y="122" width="58" height="18" rx="9" fill="#19AC52" fill-opacity="0.22" stroke="#19AC52" stroke-opacity="0.65"/>
+    <rect x="203" y="128" width="36" height="6" rx="3" fill="#4ADE80"/>
+  </g>
+
+  <!-- Right Broadcast Beacon & Telemetry Rings -->
+  <g transform="translate(454, 120)">
+    <circle cx="0" cy="0" r="70" stroke="#38BDF8" stroke-opacity="0.16" stroke-width="1.2" stroke-dasharray="4 6"/>
+    <circle cx="0" cy="0" r="50" stroke="#19AC52" stroke-opacity="0.32" stroke-width="1.6"/>
+    <circle cx="0" cy="0" r="32" fill="#06254A" stroke="#38BDF8" stroke-opacity="0.62" stroke-width="1.8"/>
+    <circle cx="0" cy="0" r="14" fill="url(#accentBlue)"/>
+    <circle cx="0" cy="0" r="5" fill="#FFFFFF"/>
+
+    <!-- Orbiting Satellite Signal Nodes -->
+    <circle cx="50" cy="0" r="5.5" fill="#19AC52" stroke="#021124" stroke-width="2"/>
+    <circle cx="-35" cy="-35" r="4.5" fill="#38BDF8" stroke="#021124" stroke-width="2"/>
+    <circle cx="-26" cy="42" r="4.5" fill="#38BDF8" stroke="#021124" stroke-width="2"/>
+  </g>
+
+  <!-- Floating Mini Dispatch Card -->
+  <g transform="translate(306, 134)">
+    <rect x="0" y="0" width="96" height="54" rx="10" fill="#082A56" stroke="#19AC52" stroke-opacity="0.58" stroke-width="1.3"/>
+    <circle cx="20" cy="20" r="7" fill="#19AC52"/>
+    <path d="M17 20l2 2 4-4" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="34" y="16" width="46" height="7" rx="3.5" fill="#E0F2FE"/>
+    <rect x="14" y="34" width="66" height="6" rx="3" fill="#64748B" fill-opacity="0.8"/>
+  </g>
+</svg>

@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Product &amp; Services | Teleindia Networks Private Limited</title>
+  <meta name="description"
+    content="Explore Teleindia's end-to-end telecom solutions: Deployment & Integration, Submarine Networks, Managed Services, System Integration, Product Reselling, Consulting & Audit, Warehousing & Logistics, and MOFN." />
+  <meta property="og:title" content="Teleindia Services | Total Telecom Solutions" />
+  <meta property="og:description"
+    content="Integrated telecom engineering services from deployment and subsea to MOFN and 24/7 managed operations." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/images/section-lifecycle-dark.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Poppins:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="assets/css/common.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="assets/css/theme.css" />
+  <link rel="stylesheet" href="assets/css/animation.css" />
+  <link rel="stylesheet" href="assets/css/pages/services.css" />
+</head>
+
+<body class="services-page antialiased">
+
+  <div id="site-header"></div>
+
+  <main>
+    <section class="page-hero svc-hero" aria-label="Services hero">
+      <div class="hero-grid-overlay" aria-hidden="true"></div>
+      <div
+        class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+        <div class="lg:col-span-7 space-y-5" data-reveal="up">
+          <nav class="flex items-center gap-2 text-xs font-mono-tech uppercase tracking-widest text-ti-muted">
+            <a href="index.html" class="hover:text-ti-accent transition-colors">Home</a>
+            <span>/</span>
+            <span class="text-ti-highlight">Services</span>
+          </nav>
+          <h1 class="ti-page-title" data-split>
+            End-to-End Solutions for <span class="ti-gradient-text">Telecom Networks</span>
+          </h1>
+          <p class="ti-page-lead">
+            From network deployment and submarine connectivity to optical transport, supply chain and managed
+            operations, Teleindia delivers integrated engineering services for operators, OEMs and technology partners.
+          </p>
+          <div class="flex flex-wrap gap-3">
+            <a href="#services-catalog" class="btn-primary btn-magnetic"><span>Explore Service Lines</span></a>
+            <a href="contact.html" class="btn-outline-light">Talk to Engineering</a>
+          </div>
+        </div>
+        <div class="lg:col-span-5" data-reveal="right" data-delay="80">
+          <div class="svc-hero-frame">
+            <img src="assets/images/section-lifecycle-dark.jpg" alt="Teleindia end-to-end telecom lifecycle"
+              class="svc-hero-img" loading="eager" />
+            <span class="svc-hero-orbit" aria-hidden="true"></span>
+            <span class="svc-hero-scan" aria-hidden="true"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="services-catalog" class="section-pad pb-10 lg:pb-16 border-t border-white/[0.08]">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="svc-toolbar p-5 sm:p-6 mb-10 space-y-4" data-reveal="up">
+          <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+            <div>
+              <div class="flex flex-wrap items-center gap-2.5">
+                <h2 class="ti-section-title">Product &amp; Services</h2>
+                <span id="services-count-badge"
+                  class="px-3 py-1 rounded-full bg-ti-accent/15 border border-ti-accent/25 text-ti-accent font-mono-tech text-xs font-bold">7
+                  Solutions</span>
+              </div>
+              <p class="text-sm text-ti-muted mt-1">Explore technical scope, delivery methodologies, deliverables and
+                execution across each discipline.</p>
+            </div>
+            <div class="relative w-full lg:w-72">
+              <input id="services-search-input" type="search" placeholder="Search capabilities, MOFN, DWDM…"
+                class="ti-input pl-10" />
+              <svg class="w-4 h-4 text-ti-muted absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none"
+                fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round"
+                  d="M21 21l-4.35-4.35m1.85-5.15a7 7 0 11-14 0 7 7 0 0114 0z" />
+              </svg>
+            </div>
+          </div>
+          <div id="services-filter-bar" class="pt-3 border-t border-white/10 flex flex-wrap gap-2"></div>
+        </div>
+
+        <div id="services-listing-grid" class="grid grid-cols-1 md:grid-cols-2 gap-7"></div>
+        <div id="services-pagination" class="mt-10"></div>
+
+        <div class="mt-8 lg:mt-10 svc-lifecycle-panel p-7 sm:p-10 relative overflow-hidden" data-reveal="up">
+          <div class="glass-card-glow" aria-hidden="true"></div>
+          <div class="relative z-10 space-y-8">
+            <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+              <div class="max-w-2xl">
+                <h3 class="font-display text-lg sm:text-xl font-bold text-white">Integrated Lifecycle Delivery Under One
+                  Accountable Partner</h3>
+                <p class="text-ti-muted text-sm sm:text-base mt-2">
+                  Combine network consulting, OEM product reselling, warehousing &amp; logistics, deployment &amp;
+                  integration and managed operations seamlessly.
+                </p>
+              </div>
+              <a href="contact.html" class="btn-primary btn-magnetic shrink-0"><span>Discuss Your
+                  Requirements</span></a>
+            </div>
+            <div
+              class="svc-lifecycle-steps grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 pt-6 border-t border-white/10">
+              <a href="service-detail.html?service=consulting" class="svc-stage-tile">
+                <span class="svc-stage-tile__dot" aria-hidden="true"></span>
+                <p class="text-xs font-mono-tech font-bold text-ti-highlight uppercase tracking-wider">Assess</p>
+                <p class="font-display font-bold text-white mt-1">Consulting &amp; Audit</p>
+                <p class="text-xs text-ti-muted mt-1.5 leading-relaxed">Site readiness, gap analysis &amp; network
+                  planning</p>
+              </a>
+              <a href="service-detail.html?service=product-reselling" class="svc-stage-tile">
+                <span class="svc-stage-tile__dot" aria-hidden="true"></span>
+                <p class="text-xs font-mono-tech font-bold text-ti-accent uppercase tracking-wider">Source &amp; Store
+                </p>
+                <p class="font-display font-bold text-white mt-1">Reselling &amp; Logistics</p>
+                <p class="text-xs text-ti-muted mt-1.5 leading-relaxed">Optical networking, warehousing &amp; site
+                  dispatch</p>
+              </a>
+              <a href="service-detail.html?service=deployment" class="svc-stage-tile">
+                <span class="svc-stage-tile__dot" aria-hidden="true"></span>
+                <p class="text-xs font-mono-tech font-bold text-ti-highlight uppercase tracking-wider">Build &amp; Test
+                </p>
+                <p class="font-display font-bold text-white mt-1">Deploy, Subsea &amp; MOFN</p>
+                <p class="text-xs text-ti-muted mt-1.5 leading-relaxed">Installation, DWDM turn-up &amp; acceptance
+                  testing</p>
+              </a>
+              <a href="service-detail.html?service=managed" class="svc-stage-tile">
+                <span class="svc-stage-tile__dot" aria-hidden="true"></span>
+                <p class="text-xs font-mono-tech font-bold text-ti-accent uppercase tracking-wider">Operate</p>
+                <p class="font-display font-bold text-white mt-1">Managed Services</p>
+                <p class="text-xs text-ti-muted mt-1.5 leading-relaxed">NOC, BSS/OSS &amp; SLA governance</p>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js" defer></script>
+  <script src="assets/js/site-data.js"></script>
+  <script src="assets/js/animation.js" defer></script>
+  <script src="assets/js/animations.js" defer></script>
+  <script src="assets/js/common.js" defer></script>
+  <script src="assets/js/pages/services.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+</body>
+
+</html>

@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Project Case Study | Teleindia Networks Private Limited</title>
+  <meta name="description" content="Detailed telecom engineering case study, scope, outcomes and deliverables from Teleindia." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Poppins:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="assets/css/common.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="assets/css/theme.css" />
+  <link rel="stylesheet" href="assets/css/animation.css" />
+  <link rel="stylesheet" href="assets/css/pages/project-detail.css" />
+</head>
+<body class="project-detail-page antialiased">
+
+  <div id="site-header"></div>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="page-hero pd-hero relative overflow-hidden" aria-label="Project overview">
+      <div class="ti-aurora-layer" aria-hidden="true">
+        <div class="ti-aurora-wave ti-aurora-wave--blue"></div>
+        <div class="ti-aurora-wave ti-aurora-wave--green"></div>
+      </div>
+      <div class="hero-grid-overlay" aria-hidden="true"></div>
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+        <div class="lg:col-span-7 space-y-4">
+          <nav class="flex flex-wrap items-center gap-2 text-xs font-mono-tech uppercase tracking-widest text-ti-green" aria-label="Breadcrumb">
+            <a href="index.html" class="hover:text-white text-slate-300 transition-colors">Home</a>
+            <span class="text-slate-400">/</span>
+            <a href="projects.html" class="hover:text-white text-slate-300 transition-colors">Projects</a>
+            <span class="text-slate-400">/</span>
+            <span id="pd-breadcrumb">Case Study</span>
+          </nav>
+
+          <div>
+            <span id="pd-category" class="inline-flex items-center px-3.5 py-1 rounded-full bg-white/10 border border-white/20 backdrop-blur-md text-xs font-semibold text-ti-green"></span>
+          </div>
+
+          <h1 id="pd-title" class="ti-page-title"></h1>
+          <p id="pd-summary" class="text-sm sm:text-base text-slate-200 leading-relaxed max-w-2xl"></p>
+          <div id="pd-tags" class="pt-1 flex flex-wrap gap-2"></div>
+        </div>
+
+        <div class="lg:col-span-5">
+          <div class="pd-hero-card pd-anim-card">
+            <div class="pd-hero-media">
+              <img id="pd-hero-image" src="assets/images/hero-telecom-network.jpg" alt="Project Case Study Visual" class="pd-hero-img" loading="eager" />
+              <div class="ti-card-media-overlay"></div>
+              <span class="pd-hero-scan" aria-hidden="true"></span>
+            </div>
+            <div class="pd-meta-grid">
+              <div class="pd-meta-item">
+                <span class="pd-meta-label">Segment</span>
+                <p id="pd-client" class="pd-meta-value"></p>
+              </div>
+              <div class="pd-meta-item">
+                <span class="pd-meta-label">Locations</span>
+                <p id="pd-locations" class="pd-meta-value"></p>
+              </div>
+              <div class="pd-meta-item">
+                <span class="pd-meta-label">Window</span>
+                <p id="pd-year" class="pd-meta-value pd-meta-value--accent"></p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Case Study Breakdown + Sidebar -->
+    <section class="section-pad border-t border-white/10">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+        <div class="lg:col-span-8 grid grid-cols-1 md:grid-cols-2 gap-6 items-stretch" data-reveal="up">
+          <article class="pd-stage-card pd-stage-card--blue pd-anim-card">
+            <div class="pd-stage-card__head">
+              <span class="pd-icon-chip" aria-hidden="true">
+                <svg fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r="1.5" fill="currentColor"/></svg>
+              </span>
+              <div>
+                <span class="pd-step-pill">01 &middot; Project Overview</span>
+                <h2 class="font-display text-lg font-bold text-white leading-snug mt-1">Background &amp; Customer Requirement</h2>
+              </div>
+            </div>
+            <p id="pd-challenge" class="text-sm sm:text-[15px] text-ti-muted leading-relaxed"></p>
+          </article>
+
+          <article class="pd-stage-card pd-stage-card--blue pd-anim-card">
+            <div class="pd-stage-card__head">
+              <span class="pd-icon-chip" aria-hidden="true">
+                <svg fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+              </span>
+              <div>
+                <span class="pd-step-pill">02 &middot; Project Scope</span>
+                <h2 class="font-display text-lg font-bold text-white leading-snug mt-1">Services &amp; Technical Activities</h2>
+              </div>
+            </div>
+            <ul id="pd-deliverables" class="space-y-3"></ul>
+          </article>
+
+          <article class="pd-stage-card pd-stage-card--green pd-anim-card">
+            <div class="pd-stage-card__head">
+              <span class="pd-icon-chip pd-icon-chip--green" aria-hidden="true">
+                <svg fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="2"/><path stroke-linecap="round" d="M9 1v3m6-3v3M9 20v3m6-3v3M20 9h3m-3 6h3M1 9h3m-3 6h3"/></svg>
+              </span>
+              <div>
+                <span class="pd-step-pill pd-step-pill--green">03 &middot; Our Execution</span>
+                <h2 class="font-display text-lg font-bold text-white leading-snug mt-1">Engineering Approach &amp; Implementation</h2>
+              </div>
+            </div>
+            <p id="pd-solution" class="text-sm sm:text-[15px] text-ti-muted leading-relaxed"></p>
+          </article>
+
+          <article class="pd-stage-card pd-stage-card--green pd-anim-card">
+            <div class="pd-stage-card__head">
+              <span class="pd-icon-chip pd-icon-chip--green" aria-hidden="true">
+                <svg fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24"><circle cx="12" cy="8" r="6"/><path stroke-linecap="round" stroke-linejoin="round" d="M8.5 13.5L7 22l5-2.8L17 22l-1.5-8.5"/></svg>
+              </span>
+              <div>
+                <span class="pd-step-pill pd-step-pill--green">04 &middot; Project Outcome</span>
+                <h2 class="font-display text-lg font-bold text-white leading-snug mt-1">Verified Deliverables &amp; Results</h2>
+              </div>
+            </div>
+            <ul id="pd-outcomes" class="space-y-3"></ul>
+          </article>
+        </div>
+
+        <aside class="lg:col-span-4 lg:sticky lg:top-28 space-y-6" data-reveal="right">
+          <div id="pd-related-service" class="pd-side-card pd-anim-card"></div>
+
+          <div class="pd-side-card pd-cta-card pd-anim-card space-y-4">
+            <span class="pd-step-pill pd-step-pill--green">Project Consultation</span>
+            <h3 class="font-display text-xl font-bold text-white leading-snug">Planning a Similar Network Rollout?</h3>
+            <p class="text-sm text-ti-muted leading-relaxed">
+              Connect with our optical, submarine and managed service engineers to discuss project scope and timelines.
+            </p>
+            <div class="pt-1 flex flex-col gap-2.5">
+              <a href="contact.html" class="btn-primary w-full text-sm justify-center"><span>Discuss Your Project</span></a>
+              <a href="projects.html" class="btn-outline-light w-full text-sm justify-center"><span>Explore All Projects</span></a>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Related Case Studies -->
+    <section class="section-pad pb-10 lg:pb-16 border-t border-white/10">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-wrap items-end justify-between gap-4 mb-8" data-reveal="up">
+          <div>
+            <h2 class="ti-section-title">More Project Stories</h2>
+            <p class="text-sm text-ti-muted mt-1.5">Explore additional telecom engineering and deployment case studies.</p>
+          </div>
+          <a href="projects.html" class="btn-outline-light text-sm"><span>View All Projects</span></a>
+        </div>
+        <div id="pd-other-projects" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js" defer></script>
+  <script src="assets/js/site-data.js"></script>
+  <script src="assets/js/animation.js" defer></script>
+  <script src="assets/js/animations.js" defer></script>
+  <script src="assets/js/common.js" defer></script>
+  <script src="assets/js/pages/project-detail.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

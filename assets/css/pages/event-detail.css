@@ -1,0 +1,30 @@
+/* Event detail — dark glass */
+
+.event-detail-page {
+  background: var(--ti-bg);
+  color: #fff;
+}
+
+.agenda-row {
+  border: 1px solid var(--ti-glass-border);
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(12px);
+}
+
+.speaker-card {
+  border: 1px solid var(--ti-glass-border);
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.highlight-check {
+  margin-top: 0.125rem;
+  width: 1.25rem;
+  height: 1.25rem;
+  border-radius: 999px;
+  background: rgba(0, 229, 168, 0.15);
+  color: var(--ti-highlight);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
